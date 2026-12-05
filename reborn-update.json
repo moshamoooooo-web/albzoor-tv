@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19-reborn",
+  "versionCode": 21,
+  "versionName": "1.0.20-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "6e4bb3d125a025b96c0e57bdd61ec6e706f2ea5f9749b7cb3ce85c04b2ee6fb6",
+  "sha256": "3eb623a932f35813f76895f0fff5d2a1a30150ce50fd4e5daef5869d1a200a7f",
   "size": 20396811,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.19/1-ALBZOOR-TV-1.0.19-code20.apk",
-  "notes": "نسخة تجريبية: استيراد الصور عبر Groq مع نافذة تأكيد، ترجمة عربية فصحى بسياق مع مرشح كلام، وزر ترجمة بنقرة واحدة بلا نوافذ مع شريط MBC2. ثبتت بالاختبارات المحلية فقط، ولم يثبت التشغيل على التلفزيون. مفتاح واحد وحدود محلية. الدبلجة مؤجلة."
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.20/2-1-ALBZOOR-TV-1.0.20-code21.apk",
+  "notes": "نسخة تجريبية: فحص الاستيراد لا يعلق على سيرفر بطيء (بوابة لكل سيرفر وتوقف مؤقت)، مهلة اتصال أطول، تجربة المسار التالي عند انتهاء المهلة، إيصال اتصال أوضح، وسطر المساحة في التحديثات. ثبتت بالاختبارات المحلية فقط، ولم يثبت التشغيل على التلفزيون."
 }
