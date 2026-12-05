@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.20-reborn",
+  "versionCode": 22,
+  "versionName": "1.0.18-rb-c22",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "3eb623a932f35813f76895f0fff5d2a1a30150ce50fd4e5daef5869d1a200a7f",
-  "size": 20396811,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.20/2-1-ALBZOOR-TV-1.0.20-code21.apk",
-  "notes": "نسخة تجريبية: فحص الاستيراد لا يعلق على سيرفر بطيء (بوابة لكل سيرفر وتوقف مؤقت)، مهلة اتصال أطول، تجربة المسار التالي عند انتهاء المهلة، إيصال اتصال أوضح، وسطر المساحة في التحديثات. ثبتت بالاختبارات المحلية فقط، ولم يثبت التشغيل على التلفزيون."
+  "sha256": "998a1d0c50225f38714876ee58f4929fa6951424d3f566c3e38ee4dce691fd2b",
+  "size": 20388619,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.22/1-ALBZOOR-TV-1.0.18-rb-c22.apk",
+  "notes": "العودة إلى سلوك الإصدار 1.0.18 (نفس ملفات 1.0.18 تماما مع رقم إصدار أعلى للتحديث). لم يثبت التشغيل على التلفزيون."
 }
