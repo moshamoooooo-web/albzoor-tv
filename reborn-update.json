@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16-reborn",
+  "versionCode": 20,
+  "versionName": "1.0.19-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "6da8fa548f8a6e180a7e959b86cab06e82be775098bf6c0680e76266af358834",
-  "size": 20376331,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.16/1-ALBZOOR-TV-1.0.16-code17-UNVERIFIED-DEVELOPMENT.apk",
-  "notes": "نسخة تجريبية: إصلاح رجوع أسماء القنوات المحملة من الإعدادات لستالكر واكستريم، ومزامنة دقة القناة تحت الشعار. تجربة نصية واحدة وفحص صوت محلي بلا تغيير المشغل أو مستوى الصوت. أوضاع الدبلجة وGemini Live مخفية مؤقتاً. نجح241 اختباراً محلياً، ولم يثبت التشغيل على التلفزيون. مشكلة الرجوع من ملء الشاشة للتصفح ما زالت غير مؤكدة. الحساب المجاني غير مضمون بعداد محلي. لا إعادة تلقائية."
+  "sha256": "6e4bb3d125a025b96c0e57bdd61ec6e706f2ea5f9749b7cb3ce85c04b2ee6fb6",
+  "size": 20396811,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.19/1-ALBZOOR-TV-1.0.19-code20.apk",
+  "notes": "نسخة تجريبية: استيراد الصور عبر Groq مع نافذة تأكيد، ترجمة عربية فصحى بسياق مع مرشح كلام، وزر ترجمة بنقرة واحدة بلا نوافذ مع شريط MBC2. ثبتت بالاختبارات المحلية فقط، ولم يثبت التشغيل على التلفزيون. مفتاح واحد وحدود محلية. الدبلجة مؤجلة."
 }
