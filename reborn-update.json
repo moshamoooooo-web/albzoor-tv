@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "1.0.30-reborn",
+  "versionCode": 35,
+  "versionName": "1.0.31-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "19f2b6911093b0ba03546f62b924b065f4252a48fdb1aa7f3bd14b2a688aca1d",
+  "sha256": "ca981de7b613d72a2c75fcd355e385cc64a2c318988f0376aef44d15637abca1",
   "size": 20409099,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.34/1-ALBZOOR-TV-1.0.30-code34.apk",
-  "notes": "إصلاح بناء: إعادة المحاولة بوكيل VLC عند أخطاء 4xx، إعادة فتح فورية عند انتهاء البث المباشر، إصلاح ساعة سجل الاسترجاع، وتوسيع قراءة تاريخ الصلاحية. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.35/1-ALBZOOR-TV-1.0.31-code35.apk",
+  "notes": "فتح قائمة البث المباشر: تحميل أول باقة قبل فتح الشاشة (Xtream وStalker) لتجنب ظهور عمود القنوات فارغاً. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
 }
