@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.27-reborn",
+  "versionCode": 31,
+  "versionName": "1.0.27-diag-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "64c6a65ae6f8fa5a2442f4e0d9abf09198716359af0fff8e0f3b80d6a9dbccb2",
+  "sha256": "c2ff9d1ed57973726a91681665c5f7be8c98edb849e2deda8537d776992dbf27",
   "size": 20405003,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.30/3-ALBZOOR-TV-1.0.27-code30.apk",
-  "notes": "إصلاح تحميل قنوات ستالكر (إعادة محاولة الصفحات وعرض ما تم تحميله)، إخفاء الباقات ذات الأسماء الخاصة بالكبار في الوضع العائلي، تجاوز التصنيفات المعيبة في إكستريم بدل رفض الحساب، وتصحيح مؤشر الإنترنت. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.31/1-ALBZOOR-TV-1.0.27-diag-code31.apk",
+  "notes": "نسخة تشخيص لمشكلة ستالكر: تضيف شاشة تتبع في الإعدادات > المصادر والشبكة > تشخيص التشغيل. لا تغيير في السلوك. تم اختبارها برمجيا فقط ولم يثبت التشغيل على التلفزيون."
 }
