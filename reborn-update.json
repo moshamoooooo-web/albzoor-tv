@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "1.0.28-reborn",
+  "versionCode": 33,
+  "versionName": "1.0.29-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "a6f10c50bb7b709a0565bd05ac2973e86fec4f9ed05f907ea78d7014bca96ed1",
-  "size": 20405003,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.32/2-ALBZOOR-TV-1.0.28-code32.apk",
-  "notes": "إصلاح تحميل قوائم ستالكر: بعض البوابات ترجع رقم صفحة 0 فيرفضها التطبيق. الآن يتم قبولها مع بقاء حماية التكرار. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
+  "sha256": "783d91d1e8c88f74f8b056a2097d1b4fab3931e600975042c2a0640b09764b59",
+  "size": 20409099,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.33/1-ALBZOOR-TV-1.0.29-code33.apk",
+  "notes": "تحسين استرجاع البث عند التجمّد: حدّ أسرع للبث المباشر (8 ثوانٍ)، وسجل استرجاع في شاشة التشخيص، وسطور تشخيص لحقول صلاحية ستالكر. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
 }
