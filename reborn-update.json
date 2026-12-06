@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.27-diag-reborn",
+  "versionCode": 32,
+  "versionName": "1.0.28-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "c2ff9d1ed57973726a91681665c5f7be8c98edb849e2deda8537d776992dbf27",
+  "sha256": "a6f10c50bb7b709a0565bd05ac2973e86fec4f9ed05f907ea78d7014bca96ed1",
   "size": 20405003,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.31/1-ALBZOOR-TV-1.0.27-diag-code31.apk",
-  "notes": "نسخة تشخيص لمشكلة ستالكر: تضيف شاشة تتبع في الإعدادات > المصادر والشبكة > تشخيص التشغيل. لا تغيير في السلوك. تم اختبارها برمجيا فقط ولم يثبت التشغيل على التلفزيون."
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.32/2-ALBZOOR-TV-1.0.28-code32.apk",
+  "notes": "إصلاح تحميل قوائم ستالكر: بعض البوابات ترجع رقم صفحة 0 فيرفضها التطبيق. الآن يتم قبولها مع بقاء حماية التكرار. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
 }
