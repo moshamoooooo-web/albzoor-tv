@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.31-reborn",
+  "versionCode": 36,
+  "versionName": "1.0.32-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "ca981de7b613d72a2c75fcd355e385cc64a2c318988f0376aef44d15637abca1",
-  "size": 20409099,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.35/1-ALBZOOR-TV-1.0.31-code35.apk",
-  "notes": "فتح قائمة البث المباشر: تحميل أول باقة قبل فتح الشاشة (Xtream وStalker) لتجنب ظهور عمود القنوات فارغاً. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
+  "sha256": "3ff2f6eaea72e604d8c042912d05f5812200edaed93e9237252e3f21b701f640",
+  "size": 20413195,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.36/1-ALBZOOR-TV-1.0.32-code36.apk",
+  "notes": "منع ظهور عمود القنوات فارغاً عند فتح القائمة، قراءة ملف TXT الكبير دون قطع بعد 3 دقائق مع عرض التقدم، صيغ تاريخ أكثر لانتهاء Stalker، وتجربة مشغل ثانٍ (مطفأة افتراضياً). تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
 }
