@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.25-reborn",
+  "versionCode": 30,
+  "versionName": "1.0.27-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "183a6dd8c5166b17bacb3bf751624036c9bf7fec48cc56131c12ef3c5d56a950",
+  "sha256": "64c6a65ae6f8fa5a2442f4e0d9abf09198716359af0fff8e0f3b80d6a9dbccb2",
   "size": 20405003,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.28/1-ALBZOOR-TV-1.0.25-code28.apk",
-  "notes": "تحسين فتح أقسام البث المباشر، ذاكرة التركيز في الأقسام، مؤشر الإنترنت في الرئيسية، فحص الخادم مع إعادة محاولة، تفاصيل التخزين، وعدد القنوات الإجمالي. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.30/3-ALBZOOR-TV-1.0.27-code30.apk",
+  "notes": "إصلاح تحميل قنوات ستالكر (إعادة محاولة الصفحات وعرض ما تم تحميله)، إخفاء الباقات ذات الأسماء الخاصة بالكبار في الوضع العائلي، تجاوز التصنيفات المعيبة في إكستريم بدل رفض الحساب، وتصحيح مؤشر الإنترنت. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
 }
