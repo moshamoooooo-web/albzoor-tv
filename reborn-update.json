@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.18-rb-c22",
+  "versionCode": 28,
+  "versionName": "1.0.25-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "998a1d0c50225f38714876ee58f4929fa6951424d3f566c3e38ee4dce691fd2b",
-  "size": 20388619,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.22/1-ALBZOOR-TV-1.0.18-rb-c22.apk",
-  "notes": "العودة إلى سلوك الإصدار 1.0.18 (نفس ملفات 1.0.18 تماما مع رقم إصدار أعلى للتحديث). لم يثبت التشغيل على التلفزيون."
+  "sha256": "183a6dd8c5166b17bacb3bf751624036c9bf7fec48cc56131c12ef3c5d56a950",
+  "size": 20405003,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.28/1-ALBZOOR-TV-1.0.25-code28.apk",
+  "notes": "تحسين فتح أقسام البث المباشر، ذاكرة التركيز في الأقسام، مؤشر الإنترنت في الرئيسية، فحص الخادم مع إعادة محاولة، تفاصيل التخزين، وعدد القنوات الإجمالي. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
 }
