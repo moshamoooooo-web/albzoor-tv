@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.29-reborn",
+  "versionCode": 34,
+  "versionName": "1.0.30-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "783d91d1e8c88f74f8b056a2097d1b4fab3931e600975042c2a0640b09764b59",
+  "sha256": "19f2b6911093b0ba03546f62b924b065f4252a48fdb1aa7f3bd14b2a688aca1d",
   "size": 20409099,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.33/1-ALBZOOR-TV-1.0.29-code33.apk",
-  "notes": "تحسين استرجاع البث عند التجمّد: حدّ أسرع للبث المباشر (8 ثوانٍ)، وسجل استرجاع في شاشة التشخيص، وسطور تشخيص لحقول صلاحية ستالكر. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.34/1-ALBZOOR-TV-1.0.30-code34.apk",
+  "notes": "إصلاح بناء: إعادة المحاولة بوكيل VLC عند أخطاء 4xx، إعادة فتح فورية عند انتهاء البث المباشر، إصلاح ساعة سجل الاسترجاع، وتوسيع قراءة تاريخ الصلاحية. تم اختباره برمجيا فقط ولم يثبت التشغيل على التلفزيون."
 }
