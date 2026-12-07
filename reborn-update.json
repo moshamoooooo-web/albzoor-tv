@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "1.0.34-reborn",
+  "versionCode": 39,
+  "versionName": "1.0.35-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "979667bacee09e6eb2761e5549bee9f96fa0fbabf6dbe55b0ace8b2597204b35",
-  "size": 20417291,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.38/1-1-ALBZOOR-TV-1.0.34-code38.apk",
-  "notes": "1.0.34: إصلاح إعادة الاتصال الصامت (3 محاولات قبل الرسالة) + تشخيصات COLS/EXPIRY فقط بدون تغيير سلوك الأعمدة. تم الاختبار برمجيا فقط ولم يثبت على التلفزيون."
+  "sha256": "b4710750d5b62347fa87f1162fd5e7229cb5bbf9ba4029f5c85c7b0ff1048e7f",
+  "size": 20421387,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.39/1-1-ALBZOOR-TV-1.0.35-code39.apk",
+  "notes": "1.0.35: ثيم كامل (الخلفيات والرئيسية والقوائم والمشغّل والنوافذ) + إعادة الاتصال الصامت + تشخيصات ACCT/EXPIRY/COLS ومراقب تجمّد. شاشة الاستيراد والشيمر بدون ثيم. تم الاختبار برمجيا فقط ولم يثبت على التلفزيون."
 }
