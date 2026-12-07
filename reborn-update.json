@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "1.0.35-reborn",
+  "versionCode": 40,
+  "versionName": "1.0.36-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "b4710750d5b62347fa87f1162fd5e7229cb5bbf9ba4029f5c85c7b0ff1048e7f",
-  "size": 20421387,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.39/1-1-ALBZOOR-TV-1.0.35-code39.apk",
-  "notes": "1.0.35: ثيم كامل (الخلفيات والرئيسية والقوائم والمشغّل والنوافذ) + إعادة الاتصال الصامت + تشخيصات ACCT/EXPIRY/COLS ومراقب تجمّد. شاشة الاستيراد والشيمر بدون ثيم. تم الاختبار برمجيا فقط ولم يثبت على التلفزيون."
+  "sha256": "12b5df440e04f03991f6b6cedb5a856d3f181de5ee34dcfe0f060f557f92c399",
+  "size": 20425483,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.40/1-1-ALBZOOR-TV-1.0.36-code40.apk",
+  "notes": "1.0.36: تحميل القسم كاملاً دفعة واحدة عند أول دخول (المباشر والأفلام والمسلسلات) مع ظهور العمودين معاً، وبند جديد في الإعدادات: استراتيجية المحتوى، وبند مستقل للثيم، وإصلاح تجمّد استيراد ملفات TXT الكبيرة. تم الاختبار برمجيا فقط ولم يثبت على التلفزيون."
 }
