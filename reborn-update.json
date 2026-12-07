@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "1.0.33-reborn",
+  "versionCode": 38,
+  "versionName": "1.0.34-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "caef45d528914c9b72a06863150e81b0390d816a0702d50122c0fc5a4ccf3bfc",
+  "sha256": "979667bacee09e6eb2761e5549bee9f96fa0fbabf6dbe55b0ace8b2597204b35",
   "size": 20417291,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.37/1-1-ALBZOOR-TV-1.0.33-code37.apk",
-  "notes": "فلتر العائلة، خيار الإنترنت الضعيف ومؤشر الشبكة داخل المشغل، نافذة الشبكة، 5 ثيمات، تحسين استيراد ملفات TXT الكبيرة. تم الاختبار برمجيا ولم يثبت التشغيل على التلفزيون."
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.38/1-1-ALBZOOR-TV-1.0.34-code38.apk",
+  "notes": "1.0.34: إصلاح إعادة الاتصال الصامت (3 محاولات قبل الرسالة) + تشخيصات COLS/EXPIRY فقط بدون تغيير سلوك الأعمدة. تم الاختبار برمجيا فقط ولم يثبت على التلفزيون."
 }
