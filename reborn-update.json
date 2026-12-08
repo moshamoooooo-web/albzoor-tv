@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "1.0.37-reborn",
+  "versionCode": 42,
+  "versionName": "1.0.38-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "c27a02fc88d8a249f63ccdf5c52555c2906a65eefe046b26a8ea783e069fc1e5",
-  "size": 20429579,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.41/1-1-ALBZOOR-TV-1.0.37-code41.apk",
-  "notes": "1.0.37: دعم استيراد ملفات M3U وHTML والملفات المختلطة، وإصلاح بطء قراءة الملفات الكبيرة مع عدّاد تقدّم وزر إلغاء، وقاعدة بيانات أخف بدون الحاجة لإعادة تحميل القوائم، وتثبيت لون التحديد في كل الثيمات، وتحسين التنقل بين التصنيفات. تم الاختبار برمجيا فقط ولم يثبت على التلفزيون."
+  "sha256": "6d317445231cd1c62d572927c84abe48b16ba91dee91f8fd5321733c1f4075e5",
+  "size": 20433675,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.42/1-1-ALBZOOR-TV-1.0.38-code42.apk",
+  "notes": "1.0.38: تحميل أفلام ومسلسلات بوابات Stalker كاملة دفعة واحدة عند أول دخول (دون جلب عند التصفح)، وخيارات جديدة في شاشة استيراد TXT: حفظ الحساب العامل الأحدث انتهاءً فقط، أو الأكثر قنوات فقط، أو الأفضل (الأحدث انتهاءً ثم الأكثر قنوات). تم الاختبار برمجيا فقط ولم يثبت على التلفزيون."
 }
