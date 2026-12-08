@@ -1,9 +1,9 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.38-reborn",
+  "versionCode": 43,
+  "versionName": "1.0.39-reborn",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "6d317445231cd1c62d572927c84abe48b16ba91dee91f8fd5321733c1f4075e5",
-  "size": 20433675,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.42/1-1-ALBZOOR-TV-1.0.38-code42.apk",
-  "notes": "1.0.38: تحميل أفلام ومسلسلات بوابات Stalker كاملة دفعة واحدة عند أول دخول (دون جلب عند التصفح)، وخيارات جديدة في شاشة استيراد TXT: حفظ الحساب العامل الأحدث انتهاءً فقط، أو الأكثر قنوات فقط، أو الأفضل (الأحدث انتهاءً ثم الأكثر قنوات). تم الاختبار برمجيا فقط ولم يثبت على التلفزيون."
+  "sha256": "c99e76b67feb8ea4a05b542f50898b561c8f3aba015d592fcd7020f3fcd1ab0a",
+  "size": 20441867,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.43/2-1-ALBZOOR-TV-1.0.39-code43.apk",
+  "notes": "1.0.39: فتح المباشر أسرع من الذاكرة، ضغط بيانات القوائم، إصلاح إغلاق التطبيق مع ملفات TXT الكبيرة، صفحة خطأ مع إعادة المحاولة لحسابات Xtream الكبيرة، تسجيل أزمنة فتح الحساب، رجوع هادئ من الإعدادات. سيُعاد تحميل المباشر مرة واحدة لكل حساب. تم الاختبار برمجيا فقط ولم يثبت على التلفزيون."
 }
