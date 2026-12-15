@@ -1,10 +1,10 @@
 {
- "versionCode": 172,
- "versionName": "1.0.172",
+ "versionCode": 173,
+ "versionName": "1.0.173",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "2d25a1b820f0cb012d5a1d1f78a1b5be716e6e134ea266cd64eaab93f99c2547",
- "size": 5671914,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.172/ALBZOOR-TV-1.0.172-code172.apk",
- "notes": "نسخة 1.0.172\n- خلل التعليق انحل: مربع التأخير ما بقى ياخد الريموت بعد ما تطلع من اللاعب.\n- مربع الصوتيات صار أصغر، وفيه سطر «تأخير الصورة» و«تأخير الصوت» وسطر بيوضح إنهم ميزان واحد.\n- «افتراضي» صار بلون التطبيق، وكل سطور الأصوات بنفس الوضوح.\n- أزرار دبلجة و CC و A ترجع تروح وترجع مع شريط التحكم.",
- "feedRevision": 148
+ "sha256": "614d54c8532cb2a13ad844d1c43356e1c6d8e03feed2d9f7835c34cc42290e4c",
+ "size": 5671863,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.173/ALBZOOR-TV-1.0.173-code173.apk",
+ "notes": "نسخة 1.0.173\n- التأخير صار يشتغل فعلاً على صوت القناة، مش بس رقم بيتحرك.\n- مربع قائمة الأصوات صار أصغر.\n- مربع التأخير صار أوضح (٧٥٪ بدل ٥٠٪).",
+ "feedRevision": 149
 }
