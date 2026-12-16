@@ -1,10 +1,10 @@
 {
- "versionCode": 178,
- "versionName": "1.0.178",
+ "versionCode": 179,
+ "versionName": "1.0.179",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "67a140b3856e7f746fd82aaa8bdf5ea7b369535a30c50c618f2cf3661214787f",
- "size": 5682340,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.178/ALBZOOR-TV-1.0.178-code178.apk",
- "notes": "صف الأصوات A / CC / دبلجة بيضل ظاهر وقت ما إنت واقف عليه: يمين ويسار بيمشوك بين الأزرار، وفوق بيرجعك عالصورة. ولما تكون عالصورة، تحت و CH+/CH- بيقلبوا قنوات متل العادة. وشريط الأخبار ما عاد يرجع من أول خبر كل ما تقلب قناة أو تفتح INFO، وصار يمشي لحد ١٠٠٠ خبر. وتأخير الترجمة ضل بالصندوق كصف رابع.",
- "feedRevision": 153
+ "sha256": "e319ba5a80e9613fddcb4e6e51efedb73005c9c2d9e2250fbb517c8c5f6baeec",
+ "size": 5682506,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.179/ALBZOOR-TV-1.0.179-code179.apk",
+ "notes": "أول ضغطة على قناة من القائمة بتفتح ملئ شاشة على طول، بدون صندوق صغير وبدون انتظار. وOK من المعاينة بيصير ملئ فوراً. وما ضل يطلع «لا دليل» على شاشة فاضية. وصندوق التأخير صار صف واحد إله أزراره وقيمته، وما عادت الصفوف تتحرك لما تنقل بينها. والسبلت سكرين رجع يشتغل على القنوات المباشرة.",
+ "feedRevision": 154
 }
