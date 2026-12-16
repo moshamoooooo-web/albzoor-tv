@@ -64,6 +64,13 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "headline": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
+      "line": "The Guardian",
+      "time": "2026-12-16T11:00:32+03:00",
+      "category": "كرة القدم النسائية",
+      "url": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl"
+    },
+    {
       "headline": "USWNT gets Women's World Cup 'Group of Destiny,' but it can't take it lightly",
       "line": "ESPN",
       "time": "2026-12-16T01:01:16+03:00",
@@ -83,13 +90,6 @@
       "time": "2026-12-15T21:06:21+03:00",
       "category": "كرة القدم النسائية",
       "url": "https://www.bbc.co.uk/news/articles/cm8x0zgk90zgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Carpenter ready for Chelsea's ‘must-win’ match in Champions League",
-      "line": "Sky Sports",
-      "time": "2026-12-15T21:00:00+03:00",
-      "category": "كرة القدم النسائية",
-      "url": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest"
     },
     {
       "headline": "Scottish Women's Football reported over club claims",
@@ -288,13 +288,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "headline": "Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens",
-      "line": "The Guardian",
-      "time": "2026-12-14T15:17:33+03:00",
-      "category": "كرة القدم النسائية",
-      "url": "https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox"
-    },
-    {
       "headline": "Chawinga voted BBC Women's Footballer of the Year",
       "line": "BBC Sport",
       "time": "2026-12-13T21:35:22+03:00",
@@ -349,6 +342,27 @@
       "time": "2026-12-16T02:32:39+03:00",
       "category": "كرة القدم",
       "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match"
+    },
+    {
+      "headline": "بمشاركة أردنية ..  انطلاق آسيوية الشباب للقوس والسهم في خورفكان",
+      "line": "عمون",
+      "time": "2026-12-16T10:37:20+03:00",
+      "category": "رياضة",
+      "url": "https://www.ammonnews.net/article/1052963"
+    },
+    {
+      "headline": "9 رياضات مهددة بالاستبعاد من أولمبياد بريزبين 2032",
+      "line": "عمون",
+      "time": "2026-12-16T09:42:43+03:00",
+      "category": "رياضة",
+      "url": "https://www.ammonnews.net/article/1052940"
+    },
+    {
+      "headline": "وفد إعلامي رياضي عربي يزور مستشفى سبيتار",
+      "line": "عمون",
+      "time": "2026-12-16T09:06:01+03:00",
+      "category": "رياضة",
+      "url": "https://www.ammonnews.net/article/1052921"
     },
     {
       "headline": "ميسي أفضل لاعب في الدوري الأميركي للمرة الثالثة تواليا",
@@ -470,74 +484,214 @@
       "url": "https://www.ammonnews.net/article/1052444"
     },
     {
-      "headline": "الفيصلي والرمثا يتقاسمان صدارة دوري المحترفين برصيد 21 نقطة",
-      "line": "عمون",
-      "time": "2026-12-14T10:17:17+03:00",
-      "category": "رياضة",
-      "url": "https://www.ammonnews.net/article/1052422"
+      "headline": "How Man Utd youngsters can help first-team situation",
+      "line": "BBC Sport",
+      "time": "2026-12-16T10:52:48+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "headline": "بانوراما كرة القدم الأردنية في 2026  ..  حضور عالمي واستحقاقات قارية ومحطات محلية",
-      "line": "عمون",
-      "time": "2026-12-14T10:06:21+03:00",
+      "headline": "Cacace and his 'dream team' a match made in heaven",
+      "line": "BBC Sport",
+      "time": "2026-12-16T10:51:25+03:00",
       "category": "رياضة",
-      "url": "https://www.ammonnews.net/article/1052417"
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "headline": "201 الف مشجع لبطولة كأس العالم تحت 17 سنة FIFA قطر",
-      "line": "عمون",
-      "time": "2026-12-14T09:08:54+03:00",
+      "headline": "Rangers midfielder Neil faces two months out - gossip",
+      "line": "BBC Sport",
+      "time": "2026-12-16T10:45:30+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxzd967z0vj3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
+      "line": "ESPN",
+      "time": "2026-12-16T10:30:25+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
+    },
+    {
+      "headline": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
+      "line": "ESPN",
+      "time": "2026-12-16T10:30:25+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge"
+    },
+    {
+      "headline": "Nuggets' Jokic, Blazers' Morant ejected after late-game scuffle",
+      "line": "ESPN",
+      "time": "2026-12-16T10:30:25+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle"
+    },
+    {
+      "headline": "Wemby scores 15 of Spurs' last 16 points to close out Cavs",
+      "line": "ESPN",
+      "time": "2026-12-16T10:30:25+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
+    },
+    {
+      "headline": "Ball details 'easy' fit with surging Timberwolves",
+      "line": "ESPN",
+      "time": "2026-12-16T10:30:25+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/nba/story/_/id/50793912/lamelo-ball-details-easy-fit-surging-timberwolves"
+    },
+    {
+      "headline": "Sources: Jokic is Nuggets' only untouchable in trade talks",
+      "line": "ESPN",
+      "time": "2026-12-16T10:30:25+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks"
+    },
+    {
+      "headline": "Pacers assistant Boucek not a candidate for Fever job: 'She's in the NBA'",
+      "line": "ESPN",
+      "time": "2026-12-16T10:30:25+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job"
+    },
+    {
+      "headline": "Lakers say Charter Communications' plan to sever contract 'amounts to theft'",
+      "line": "ESPN",
+      "time": "2026-12-16T10:30:25+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract"
+    },
+    {
+      "headline": "📊 Newcomer rankings: Where LeBron, Giannis and others check in",
+      "line": "ESPN",
+      "time": "2026-12-16T10:30:25+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers"
+    },
+    {
+      "headline": "'I suffered a lot' - Khelif wins on boxing return",
+      "line": "BBC Sport",
+      "time": "2026-12-16T10:29:09+03:00",
       "category": "رياضة",
-      "url": "https://www.ammonnews.net/article/1052387"
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss"
     },
     {
       "headline": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
       "line": "ESPN",
-      "time": "2026-12-16T08:46:35+03:00",
+      "time": "2026-12-16T10:29:07+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question"
     },
     {
       "headline": "Louisville's Trimble among hoops players deemed ineligible by new court ruling",
       "line": "ESPN",
-      "time": "2026-12-16T08:46:35+03:00",
+      "time": "2026-12-16T10:29:07+03:00",
       "category": "كرة السلة",
       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50791999/louisville-seth-trimble-players-declared-ineligible"
     },
     {
       "headline": "A.J. Brown's regular season over as Pats use last IR-return move on Henderson",
       "line": "ESPN",
-      "time": "2026-12-16T08:46:35+03:00",
+      "time": "2026-12-16T10:29:07+03:00",
       "category": "رياضة",
       "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs"
     },
     {
-      "headline": "Autopsy: William Jewell RB Barnett died of 'probable cardiac arrhythmia'",
-      "line": "ESPN",
-      "time": "2026-12-16T08:46:35+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/college-football/story/_/id/50794089/autopsy-finds-william-jewell-football-player-micahjo-barnett-died-probable-cardiac-arrhythmia"
-    },
-    {
       "headline": "⚡ Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL",
       "line": "ESPN",
-      "time": "2026-12-16T08:46:35+03:00",
+      "time": "2026-12-16T10:29:07+03:00",
       "category": "رياضة",
       "url": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu"
     },
     {
       "headline": "House passes amended Protect College Sports Act in bid to 'restore stability'",
       "line": "ESPN",
-      "time": "2026-12-16T08:46:34+03:00",
+      "time": "2026-12-16T10:29:06+03:00",
       "category": "رياضة",
       "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability"
     },
     {
-      "headline": "Hurley strong again on stance against 'illegal' 5th-year players",
+      "headline": "Hurley strong again on stance against 'illegal' 5th-year players: Ban them",
       "line": "ESPN",
-      "time": "2026-12-16T08:46:34+03:00",
+      "time": "2026-12-16T10:29:06+03:00",
       "category": "كرة السلة",
       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795995/hurley-strong-again-stance-fifth-year-players"
+    },
+    {
+      "headline": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "line": "BBC Sport",
+      "time": "2026-12-16T10:28:27+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Jokic vs Morant - NBA stars ejected after starting on-court brawl!",
+      "line": "Sky Sports",
+      "time": "2026-12-16T10:28:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/watch/video/13624312/nikola-jokic-vs-ja-morant-ejected-after-starting-on-court-brawl"
+    },
+    {
+      "headline": "Khelif returns to boxing to win first bout since Olympic Games",
+      "line": "Sky Sports",
+      "time": "2026-12-16T10:26:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/boxing/news/12040/13624311/imane-khelif-returns-to-boxing-to-win-first-bout-since-olympic-games-taking-a-professional-victory-in-paris"
+    },
+    {
+      "headline": "Murray and Federer return to the court for Wawrinka's farewell - live on Sky",
+      "line": "Sky Sports",
+      "time": "2026-12-16T10:00:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/tennis/news/12040/13623794/andy-murray-and-roger-federer-return-to-action-for-stan-wawrinkas-farewell-exhibition-event-on-sky-sports"
+    },
+    {
+      "headline": "Anderson: England losing 2-1 in South Africa would not be 'disastrous'",
+      "line": "Sky Sports",
+      "time": "2026-12-16T10:00:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/cricket/news/12040/13624029/james-anderson-says-2-1-defeat-for-england-in-south-africa-test-series-would-not-be-disastrous-as-he-lauds-ollie-robinson-and-kagiso-rabada"
+    },
+    {
+      "headline": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
+      "line": "BBC Sport",
+      "time": "2026-12-16T09:44:15+03:00",
+      "category": "رياضة",
+      "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Who am I? Plus today's other quizzes",
+      "line": "BBC Sport",
+      "time": "2026-12-16T09:44:05+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Cummins ruled out of second New Zealand Test with shoulder injury",
+      "line": "Sky Sports",
+      "time": "2026-12-16T09:30:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/cricket/news/12040/13624275/australia-captain-pat-cummins-ruled-out-of-second-test-against-new-zealand-after-suffering-shoulder-injury"
+    },
+    {
+      "headline": "Picking MVPs for every bowl game: Tulsa wins Salute to Veterans bowl in the final minute",
+      "line": "ESPN",
+      "time": "2026-12-16T09:27:27+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game"
+    },
+    {
+      "headline": "Wetzel: Texas Tech, Thomas Castellanos and the biggest eligibility battle of them all",
+      "line": "ESPN",
+      "time": "2026-12-16T09:24:03+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/college-football/story/_/id/50794693/texas-tech-thomas-castellanos-ineligible-playoff"
+    },
+    {
+      "headline": "Former tennis chief banned for 18 years for match-fixing",
+      "line": "BBC Sport",
+      "time": "2026-12-16T09:02:35+03:00",
+      "category": "رياضة",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "headline": "What's next for Damian Lillard? Here's everything we know so far",
@@ -545,90 +699,6 @@
       "time": "2026-12-16T08:07:52+03:00",
       "category": "كرة السلة",
       "url": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next"
-    },
-    {
-      "headline": "December 16th - Open door sixteen of the Sky Sports Advent Calendar",
-      "line": "Sky Sports",
-      "time": "2026-12-16T08:00:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/watch/video/13624101/december-16th-open-door-number-sixteen-of-the-sky-sports-advent-calendar"
-    },
-    {
-      "headline": "📊 Newcomer rankings: Where LeBron, Giannis and others check in",
-      "line": "ESPN",
-      "time": "2026-12-16T07:41:08+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers"
-    },
-    {
-      "headline": "Blazers' Lillard says he doesn't have blood clot",
-      "line": "ESPN",
-      "time": "2026-12-16T07:41:07+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
-    },
-    {
-      "headline": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
-      "line": "ESPN",
-      "time": "2026-12-16T07:41:07+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge"
-    },
-    {
-      "headline": "Wemby closes out Cavs with 29 in 4th for NBA-best Spurs",
-      "line": "ESPN",
-      "time": "2026-12-16T07:41:07+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
-    },
-    {
-      "headline": "Ball details 'easy' fit with surging Timberwolves",
-      "line": "ESPN",
-      "time": "2026-12-16T07:41:07+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/nba/story/_/id/50793912/lamelo-ball-details-easy-fit-surging-timberwolves"
-    },
-    {
-      "headline": "Sources: Jokic is Nuggets' only untouchable in trade talks",
-      "line": "ESPN",
-      "time": "2026-12-16T07:41:07+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks"
-    },
-    {
-      "headline": "Pacers assistant Boucek not a candidate for Fever job: 'She's in the NBA'",
-      "line": "ESPN",
-      "time": "2026-12-16T07:41:07+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job"
-    },
-    {
-      "headline": "Lakers say Charter Communications' plan to sever contract 'amounts to theft'",
-      "line": "ESPN",
-      "time": "2026-12-16T07:41:07+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract"
-    },
-    {
-      "headline": "Two Chilean men plead guilty to burglary of Burrow, Morant homes",
-      "line": "ESPN",
-      "time": "2026-12-16T07:41:07+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/nfl/story/_/id/50791619/two-chilean-men-plead-guilty-burglary-burrow-morant-homes"
-    },
-    {
-      "headline": "Picking MVPs for every bowl game: Tulsa wins Salute to Veterans bowl in the final minute",
-      "line": "ESPN",
-      "time": "2026-12-16T07:20:16+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game"
-    },
-    {
-      "headline": "Wetzel: Texas Tech, Thomas Castellanos and the biggest eligibility battle of them all",
-      "line": "ESPN",
-      "time": "2026-12-16T07:11:32+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/college-football/story/_/id/50794693/texas-tech-thomas-castellanos-ineligible-playoff"
     },
     {
       "headline": "US House passes college sports bill capping international athletes at 20%",
@@ -743,6 +813,13 @@
       "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "headline": "Clayton crashes out as teenager Self makes stunning Ally Pally debut",
+      "line": "Sky Sports",
+      "time": "2026-12-16T02:46:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/darts/news/12040/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut"
+    },
+    {
       "headline": "Man City reach Carabao Cup semifinals -- and it might mean more than any Premier League result",
       "line": "ESPN",
       "time": "2026-12-16T02:25:05+03:00",
@@ -827,11 +904,11 @@
       "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns"
     },
     {
-      "headline": "Hunt produces biggest upset so far as fifth seed Clayton tumbles out",
+      "headline": "Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'",
       "line": "Sky Sports",
-      "time": "2026-12-16T01:38:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/watch/video/13624267/jonny-clayton-vs-joe-hunt-world-darts-championship-highlights"
+      "time": "2026-12-16T01:57:00+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
     },
     {
       "headline": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
@@ -932,14 +1009,7 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "headline": "Linfield and Reds reach BetMcLean Cup semi-finals",
-      "line": "BBC Sport",
-      "time": "2026-12-16T00:49:45+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwkgmjd37nmxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Man City hammer 10-man Bradford to reach Carabao Cup semis",
+      "headline": "Maresca hails 'professional' Man City after thrashing Bradford to reach Carabao semis",
       "line": "Sky Sports",
       "time": "2026-12-16T00:30:00+03:00",
       "category": "كرة القدم",
@@ -979,13 +1049,6 @@
       "time": "2026-12-15T23:28:32+03:00",
       "category": "كرة السلة",
       "url": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks"
-    },
-    {
-      "headline": "A star is born! Best moments from 17-year-old Self's stunning win",
-      "line": "Sky Sports",
-      "time": "2026-12-15T23:14:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/watch/video/13624207/world-darts-championship-archie-selfs-best-moments-from-round-1-win"
     },
     {
       "headline": "Bracketology: How the Players Era could shake up (or lock in) the top two lines",
@@ -1030,7 +1093,7 @@
       "url": "https://www.theguardian.com/sport/2026/dec/15/golf-equestrian-hockey-under-threat-2032-brisbane-olympics"
     },
     {
-      "headline": "‘Money can’t buy memories’ - but PSL cash poses big questions for cricket",
+      "headline": "'Money can't buy memories' - but PSL cash poses big questions for cricket",
       "line": "Sky Sports",
       "time": "2026-12-15T22:00:00+03:00",
       "category": "رياضة",
@@ -1093,13 +1156,6 @@
       "url": "https://www.skysports.com/football/manchester-city-vs-bradford-city/live/579051"
     },
     {
-      "headline": "Gassiev to push for shot at AJ's title: 'I can knock any guy out!'",
-      "line": "Sky Sports",
-      "time": "2026-12-15T20:56:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/boxing/news/12040/13624175/fury-vs-joshua-murat-gassiev-to-push-for-his-shot-at-anthony-joshuas-wba-world-title-i-can-knock-any-guy-out"
-    },
-    {
       "headline": "Rui Pinto to lose safe house after Portuguese authorities confirm end of protected status",
       "line": "The Guardian",
       "time": "2026-12-15T20:54:46+03:00",
@@ -1142,13 +1198,6 @@
       "url": "https://www.bbc.co.uk/sport/equestrian/articles/cm0rklgdype8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "headline": "Lawrence on 'tight timeline' to clear NFL concussion protocol",
-      "line": "Sky Sports",
-      "time": "2026-12-15T20:30:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl"
-    },
-    {
       "headline": "Teenager Self becomes second-youngest main-draw winner",
       "line": "BBC Sport",
       "time": "2026-12-15T20:14:45+03:00",
@@ -1182,55 +1231,6 @@
       "time": "2026-12-15T19:34:30+03:00",
       "category": "كرة القدم",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmlyd0n7vprdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
-      "line": "ESPN",
-      "time": "2026-12-15T19:14:57+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp"
-    },
-    {
-      "headline": "Papers: Man Utd ponder £70m move for Championship striker",
-      "line": "Sky Sports",
-      "time": "2026-12-15T19:13:00+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.skysports.com/football/news/12040/13624147/man-utd-transfer-news-middlesbrough-striker-will-lankshear-monitored-ahead-of-70m-january-move-paper-talk"
-    },
-    {
-      "headline": "Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
-      "line": "The Guardian",
-      "time": "2026-12-15T18:23:42+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.theguardian.com/football/2026/dec/15/lionel-messi-mls-mvp"
-    },
-    {
-      "headline": "Hurry up and wait: twin burden of speed and accuracy puts VAR on the spot | William Ralston",
-      "line": "The Guardian",
-      "time": "2026-12-15T18:18:51+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.theguardian.com/football/2026/dec/15/video-assistant-referees-var-speed-accuracy-football-var"
-    },
-    {
-      "headline": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
-      "line": "The Guardian",
-      "time": "2026-12-15T18:15:27+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.theguardian.com/football/2026/dec/15/keep-it-tight-there-are-more-early-goals-than-ever-in-this-premier-league-season"
-    },
-    {
-      "headline": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-      "line": "The Guardian",
-      "time": "2026-12-15T18:03:39+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola"
-    },
-    {
-      "headline": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-      "line": "BBC Sport",
-      "time": "2026-12-15T17:48:37+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss"
     },
     {
       "headline": "برشلونة × ريال سوسيداد — الدوري الإسباني",
@@ -1348,15 +1348,15 @@
       "category": "كرة اليد"
     },
     {
-      "headline": "تقدير الطقس في الرمثا عند ٩ ص",
-      "line": "تقدير النموذج عند ٩ ص: غائم جزئياً، ٧.٩° والمحسوسة ٦.٥°؛ رياح جنوبية ٢.٥ كم/س وهبات ٤.٧ كم/س — Open-Meteo.com",
-      "time": "2026-12-16T09:00:00+03:00",
+      "headline": "تقدير الطقس في الرمثا عند ١١ ص",
+      "line": "تقدير النموذج عند ١١ ص: صحو غالباً، ١١.٩° والمحسوسة ١٠.١°؛ رياح شمالية غربية ٦.٥ كم/س وهبات ١٣.٣ كم/س — Open-Meteo.com",
+      "time": "2026-12-16T11:00:00+03:00",
       "category": "طقس"
     },
     {
       "headline": "توقع الساعات المقبلة في الرمثا",
-      "line": "صحو غالباً من ١٠ ص إلى ١٢ م: ١٠.١° عند ١٠ ص، ١١.٩° عند ١١ ص، و١٣.٢° عند ١٢ م؛ دون احتمال هطول — Open-Meteo.com",
-      "time": "2026-12-16T10:00:00+03:00",
+      "line": "صحو غالباً عند ١٢ م بدرجة ١٣.٢°؛ غائم جزئياً عند ١ م و٢ م: ١٣.٩° و١٤°، احتمال الهطول ٣٪ — Open-Meteo.com",
+      "time": "2026-12-16T12:00:00+03:00",
       "category": "طقس"
     },
     {
