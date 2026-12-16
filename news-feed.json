@@ -64,6 +64,27 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "headline": "Arsenal agree deal to appoint Cushing as manager",
+      "line": "BBC Sport",
+      "time": "2026-12-16T20:22:44+03:00",
+      "category": "كرة القدم النسائية",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
+      "line": "The Guardian",
+      "time": "2026-12-16T20:17:47+03:00",
+      "category": "كرة القدم النسائية",
+      "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit"
+    },
+    {
+      "headline": "Arsenal Women agree deal to appoint Cushing",
+      "line": "Sky Sports",
+      "time": "2026-12-16T19:41:00+03:00",
+      "category": "كرة القدم النسائية",
+      "url": "https://www.skysports.com/football/news/12040/13624533/arsenal-women-agree-deal-to-appoint-nick-cushing-as-head-coach"
+    },
+    {
       "headline": "Women's Champions League permutations: Who has qualified ahead of final round?",
       "line": "ESPN",
       "time": "2026-12-16T16:27:26+03:00",
@@ -97,13 +118,6 @@
       "time": "2026-12-15T17:37:37+03:00",
       "category": "كرة القدم النسائية",
       "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Cushing leading candidate to become Arsenal head coach",
-      "line": "BBC Sport",
-      "time": "2026-12-15T15:29:24+03:00",
-      "category": "كرة القدم النسائية",
-      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "headline": "England learn World Cup fate and Chelsea make a statement – Women’s Football Weekly",
@@ -260,9 +274,9 @@
       "url": "https://www.theguardian.com/football/2026/dec/10/the-infantilising-of-womens-football-fanbases-is-damaging-the-growth-of-game"
     },
     {
-      "headline": "The 50 best women's players in the world for 2026, ranked!",
+      "headline": "ESPN FC Women's Rank: The top 50 soccer players in the world",
       "line": "ESPN",
-      "time": "2026-12-16T14:54:12+03:00",
+      "time": "2026-12-16T21:01:02+03:00",
       "category": "كرة القدم النسائية",
       "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026"
     },
@@ -318,30 +332,37 @@
     {
       "headline": "Flick: Jesus' biggest problem at Barcelona is Raphinha",
       "line": "ESPN",
-      "time": "2026-12-16T18:56:55+03:00",
+      "time": "2026-12-16T21:00:35+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick"
     },
     {
       "headline": "Barça's Balde on Premier League move links: 'Whatever happens, happens'",
       "line": "ESPN",
-      "time": "2026-12-16T18:56:55+03:00",
+      "time": "2026-12-16T21:00:35+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news"
     },
     {
-      "headline": "Barça's Cancelo apologizes after red card for mocking ref with glasses gesture",
-      "line": "ESPN",
-      "time": "2026-12-16T18:56:55+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/soccer/story/_/id/50792852/barcelona-joao-calncelo-red-card-real-zaragoza-referee"
-    },
-    {
       "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Balde",
       "line": "ESPN",
-      "time": "2026-12-16T14:45:48+03:00",
+      "time": "2026-12-16T19:37:35+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde"
+    },
+    {
+      "headline": "الحسين يعبر إلى ربع نهائي كأس الاردن بفوزه على دوقرة",
+      "line": "عمون",
+      "time": "2026-12-16T20:17:42+03:00",
+      "category": "رياضة",
+      "url": "https://www.ammonnews.net/article/1053111"
+    },
+    {
+      "headline": "الفيفا يقر 250 مليون دولار للأندية غير المشاركة في كأس العالم 2025",
+      "line": "عمون",
+      "time": "2026-12-16T19:39:57+03:00",
+      "category": "رياضة",
+      "url": "https://www.ammonnews.net/article/1053105"
     },
     {
       "headline": "محاضران أردنيان يحصلان على دبلوم معلّمي المدربين من\"الفيفا\"",
@@ -470,109 +491,326 @@
       "url": "https://www.ammonnews.net/article/1052738"
     },
     {
-      "headline": "ميكروفونات الفتنة على أبواب الملاعب",
-      "line": "عمون",
-      "time": "2026-12-15T10:32:33+03:00",
-      "category": "رياضة",
-      "url": "https://www.ammonnews.net/article/1052710"
-    },
-    {
-      "headline": "محمد صلاح يغادر طرابزون عائدا إلى إنجلترا لتلقي العلاج",
-      "line": "عمون",
-      "time": "2026-12-15T09:21:51+03:00",
-      "category": "رياضة",
-      "url": "https://www.ammonnews.net/article/1052688"
-    },
-    {
-      "headline": "Bucs' Irving 'closing a chapter' as sources call situation around star RB 'fluid'",
+      "headline": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
       "line": "ESPN",
-      "time": "2026-12-16T19:01:56+03:00",
-      "category": "رياضة",
-      "url": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility"
-    },
-    {
-      "headline": "Texas Tech board chair Campbell on QB Castellanos: 'Going to play either way'",
-      "line": "ESPN",
-      "time": "2026-12-16T19:01:56+03:00",
+      "time": "2026-12-16T21:00:35+03:00",
       "category": "كرة القدم",
-      "url": "https://www.espn.com/college-football/story/_/id/50799604/texas-tech-board-chair-says-castellanos-going-play"
-    },
-    {
-      "headline": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-      "line": "ESPN",
-      "time": "2026-12-16T19:01:56+03:00",
-      "category": "رياضة",
-      "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability"
-    },
-    {
-      "headline": "Sources: Ex-Giants HC Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
-      "line": "ESPN",
-      "time": "2026-12-16T19:01:56+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu"
-    },
-    {
-      "headline": "Scheffler matches Tiger with 5th straight PGA Tour Player of Year award",
-      "line": "ESPN",
-      "time": "2026-12-16T19:01:56+03:00",
-      "category": "رياضة",
-      "url": "https://www.espn.com/golf/story/_/id/50797787/scheffler-matches-woods-5th-straight-pga-tour-player-year"
-    },
-    {
-      "headline": "Hurley strong again on stance against 'illegal' 5th-year players: Ban them",
-      "line": "ESPN",
-      "time": "2026-12-16T19:01:56+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795995/hurley-strong-again-stance-fifth-year-players"
-    },
-    {
-      "headline": "What to look for in women's volleyball's climactic last three matches of 2026",
-      "line": "ESPN",
-      "time": "2026-12-16T19:01:04+03:00",
-      "category": "رياضة",
-      "url": "https://www.espn.com/college-sports/story/_/id/50798899/womens-volleyball-semis-championship-questions-2026"
+      "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup"
     },
     {
       "headline": "Cucurella reveals what he told Messi in World Cup final: 'You're very good'",
       "line": "ESPN",
-      "time": "2026-12-16T18:56:55+03:00",
+      "time": "2026-12-16T21:00:35+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/soccer/story/_/id/50797585/marc-cucurella-lionel-messi-world-cup"
     },
     {
-      "headline": "FIFA to refocus Peace Prize after awarding it to President Trump",
+      "headline": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
       "line": "ESPN",
-      "time": "2026-12-16T18:56:55+03:00",
+      "time": "2026-12-16T21:00:35+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/soccer/story/_/id/50799464/fifa-refocus-peace-prize-football-award-president-trump"
     },
     {
-      "headline": "FIFA Council OKs three direct qualifying spots for CONMEBOL in 2030",
+      "headline": "Sources: Arsenal agree deal to appoint Denver Summit coach Cushing",
       "line": "ESPN",
-      "time": "2026-12-16T18:56:55+03:00",
+      "time": "2026-12-16T21:00:35+03:00",
       "category": "كرة القدم",
-      "url": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030"
+      "url": "https://www.espn.com/soccer/story/_/id/50800091/arsenal-agree-deal-appoint-nick-cushing-sources"
     },
     {
       "headline": "Como president: Paz's future depends on Real Madrid",
       "line": "ESPN",
-      "time": "2026-12-16T18:56:55+03:00",
+      "time": "2026-12-16T21:00:35+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/soccer/story/_/id/50797663/nico-paz-como-real-madrid-argentina-transfer-news"
     },
     {
       "headline": "Newcastle plan to build new stadium and knock down St James' Park",
       "line": "ESPN",
-      "time": "2026-12-16T18:56:55+03:00",
+      "time": "2026-12-16T21:00:35+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium"
     },
     {
       "headline": "⚽ What next for the Glazers at Man United? Will they sell amid relegation battle?",
       "line": "ESPN",
-      "time": "2026-12-16T18:56:55+03:00",
+      "time": "2026-12-16T21:00:35+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation"
+    },
+    {
+      "headline": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
+      "line": "ESPN",
+      "time": "2026-12-16T21:00:28+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland"
+    },
+    {
+      "headline": "Watford owner Pozzo in talks to sell Championship club",
+      "line": "BBC Sport",
+      "time": "2026-12-16T20:59:05+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
+      "line": "ESPN",
+      "time": "2026-12-16T20:55:13+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays"
+    },
+    {
+      "headline": "Texas Tech board chair Campbell on QB Castellanos: 'Going to play either way'",
+      "line": "ESPN",
+      "time": "2026-12-16T20:55:13+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/college-football/story/_/id/50799604/texas-tech-board-chair-says-castellanos-going-play"
+    },
+    {
+      "headline": "Bucs' Irving 'closing a chapter' as sources call situation around star RB 'fluid'",
+      "line": "ESPN",
+      "time": "2026-12-16T20:55:13+03:00",
+      "category": "رياضة",
+      "url": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility"
+    },
+    {
+      "headline": "Cowboys' Jones on if coach's deal a factor when mulling change: 'Not at all'",
+      "line": "ESPN",
+      "time": "2026-12-16T20:55:13+03:00",
+      "category": "رياضة",
+      "url": "https://www.espn.com/nfl/story/_/id/50799818/cowboys-jerry-jones-eying-final-four-games-progress"
+    },
+    {
+      "headline": "Mizzou assistant Crowe to miss game after reportedly cursing fans in chat spat",
+      "line": "ESPN",
+      "time": "2026-12-16T20:55:13+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50799947/missouri-assistant-jason-crowe-miss-game-chat-spat"
+    },
+    {
+      "headline": "Sources: Ex-Giants HC Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
+      "line": "ESPN",
+      "time": "2026-12-16T20:55:13+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu"
+    },
+    {
+      "headline": "VCU band director uses CPR to resuscitate building staffer before game",
+      "line": "ESPN",
+      "time": "2026-12-16T20:55:13+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50800273/vcu-band-director-uses-cpr-resuscitate-building-staffer"
+    },
+    {
+      "headline": "CJ Carr to the Falcons? Yates predicts every Round 1 pick in his new 2027 NFL mock draft",
+      "line": "ESPN",
+      "time": "2026-12-16T20:55:03+03:00",
+      "category": "رياضة",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions"
+    },
+    {
+      "headline": "Clubs set to agree £220m Scottish Premiership TV rights deal",
+      "line": "BBC Sport",
+      "time": "2026-12-16T20:52:08+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Transfers, court orders and flashes of QB brilliance: A Thomas Castellanos timeline",
+      "line": "ESPN",
+      "time": "2026-12-16T20:51:40+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/college-football/story/_/id/50799731/thomas-castellanos-texas-tech-red-raiders-line-cfp"
+    },
+    {
+      "headline": "Ferrari announce 2027 car launch date and name",
+      "line": "Sky Sports",
+      "time": "2026-12-16T20:41:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/f1/live-blog/12040/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+    },
+    {
+      "headline": "Piped in noise? Paranoia? Either way, Tennessee's stadium is ear-splitting loud",
+      "line": "ESPN",
+      "time": "2026-12-16T20:31:03+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/college-football/story/_/id/50784924/tennessee-volunteers-neyland-stadium-noise"
+    },
+    {
+      "headline": "Nobody has dealt with tough opponents more than Arch Manning and Texas",
+      "line": "ESPN",
+      "time": "2026-12-16T20:31:02+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/college-football/story/_/id/50790797/arch-manning-texas-longhorns-cfp-tough-opponents"
+    },
+    {
+      "headline": "After slow revolution, England run the Bullring",
+      "line": "BBC Sport",
+      "time": "2026-12-16T20:30:54+03:00",
+      "category": "رياضة",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Football clubs accused of profiting from their own charities, report finds",
+      "line": "The Guardian",
+      "time": "2026-12-16T20:24:11+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims"
+    },
+    {
+      "headline": "Dodgers' dynasty over? Plus, big moves by Padres ... and Rockies?",
+      "line": "ESPN",
+      "time": "2026-12-16T20:23:16+03:00",
+      "category": "رياضة",
+      "url": "https://www.espn.com/mlb/story/_/id/50780270/nl-west-dodgers-padres-giants-diamondbacks-rockies"
+    },
+    {
+      "headline": "Facts vs. Feelings: Five potential playoff heroes ... and two possible zeros",
+      "line": "ESPN",
+      "time": "2026-12-16T20:22:25+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50792782/facts-feelings-fantasy-advice-week-15"
+    },
+    {
+      "headline": "Matchup rankings for Week 15: Should you trust Richardson, Smith, Prescott?",
+      "line": "ESPN",
+      "time": "2026-12-16T20:22:25+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
+    },
+    {
+      "headline": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
+      "line": "The Guardian",
+      "time": "2026-12-16T20:11:03+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans"
+    },
+    {
+      "headline": "Shock exit for Rock but Doets survives double trouble",
+      "line": "BBC Sport",
+      "time": "2026-12-16T20:06:55+03:00",
+      "category": "رياضة",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Gawlas celebrates Rock scalp: 'We have had a lot of upsets here!'",
+      "line": "Sky Sports",
+      "time": "2026-12-16T20:00:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace"
+    },
+    {
+      "headline": "All you need to know about World Darts Championship",
+      "line": "BBC Sport",
+      "time": "2026-12-16T19:43:36+03:00",
+      "category": "رياضة",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Does being bottom of Premiership at Christmas mean you're doomed?",
+      "line": "BBC Sport",
+      "time": "2026-12-16T19:40:52+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Scheffler equals Woods record with fifth PGA Tour award",
+      "line": "BBC Sport",
+      "time": "2026-12-16T19:38:16+03:00",
+      "category": "رياضة",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
+      "line": "ESPN",
+      "time": "2026-12-16T19:37:35+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee"
+    },
+    {
+      "headline": "Unrivaled heads west as Santa Monica OKs 15-year deal for women’s 3x3 league",
+      "line": "The Guardian",
+      "time": "2026-12-16T19:31:51+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.theguardian.com/sport/2026/dec/16/unrivaled-womens-basketball-santa-monica-miami-move"
+    },
+    {
+      "headline": "The fight life of Celtics coach Joe Mazzulla",
+      "line": "ESPN",
+      "time": "2026-12-16T19:30:54+03:00",
+      "category": "كرة السلة",
+      "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
+    },
+    {
+      "headline": "Rock stunned by Gawlas in shock Ally Pally exit",
+      "line": "Sky Sports",
+      "time": "2026-12-16T19:30:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/darts/news/12040/13624526/world-darts-championship-josh-rock-suffers-shock-early-exit-to-adam-gawlas-at-alexandra-palace-after-kevin-doets-wins"
+    },
+    {
+      "headline": "‘Create real drama’: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
+      "line": "The Guardian",
+      "time": "2026-12-16T19:24:10+03:00",
+      "category": "رياضة",
+      "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral"
+    },
+    {
+      "headline": "Rock lands NO-LOOK 180 before sinking 140 checkout!",
+      "line": "Sky Sports",
+      "time": "2026-12-16T19:21:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/watch/video/13624524/world-darts-championship-josh-rock-lands-no-look-180-before-sinking-140-checkout"
+    },
+    {
+      "headline": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
+      "line": "Sky Sports",
+      "time": "2026-12-16T19:20:00+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.skysports.com/football/news/12040/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal"
+    },
+    {
+      "headline": "World Darts Championship schedule: Humphries, RvB in action on Wednesday",
+      "line": "Sky Sports",
+      "time": "2026-12-16T19:20:00+03:00",
+      "category": "رياضة",
+      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+    },
+    {
+      "headline": "Inside Dragons: Welsh rugby's great contradiction",
+      "line": "BBC Sport",
+      "time": "2026-12-16T19:17:42+03:00",
+      "category": "رياضة",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr3eglljlvkdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "Fifa to revamp Peace Prize after Trump controversy",
+      "line": "BBC Sport",
+      "time": "2026-12-16T19:06:39+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+      "line": "BBC Sport",
+      "time": "2026-12-16T19:05:17+03:00",
+      "category": "كرة القدم",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "headline": "What to look for in women's volleyball's climactic last three matches of 2026",
+      "line": "ESPN",
+      "time": "2026-12-16T19:04:52+03:00",
+      "category": "رياضة",
+      "url": "https://www.espn.com/college-sports/story/_/id/50798899/womens-volleyball-semis-championship-questions-2026"
+    },
+    {
+      "headline": "Root reacts to Baker becoming IPL's most expensive England player",
+      "line": "BBC Sport",
+      "time": "2026-12-16T19:01:58+03:00",
+      "category": "رياضة",
+      "url": "https://www.bbc.co.uk/sport/cricket/videos/c60mdee4nrmzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "headline": "Picking MVPs for every bowl game: Tulsa wins Salute to Veterans bowl in the final minute",
@@ -580,20 +818,6 @@
       "time": "2026-12-16T18:55:35+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game"
-    },
-    {
-      "headline": "Piped in noise? Paranoia? Either way, Tennessee's stadium is ear-splitting loud",
-      "line": "ESPN",
-      "time": "2026-12-16T18:54:12+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/college-football/story/_/id/50784924/tennessee-volunteers-neyland-stadium-noise"
-    },
-    {
-      "headline": "Nobody has dealt with tough opponents more than Arch Manning and Texas",
-      "line": "ESPN",
-      "time": "2026-12-16T18:54:12+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/college-football/story/_/id/50790797/arch-manning-texas-longhorns-cfp-tough-opponents"
     },
     {
       "headline": "Dundee won't rush finding Pressley's successor - Longwell",
@@ -608,13 +832,6 @@
       "time": "2026-12-16T18:53:03+03:00",
       "category": "كرة القدم",
       "url": "https://www.espn.com/espn/betting/story/_/id/50782308/college-football-playoff-first-round-odds-favorite-best-bets"
-    },
-    {
-      "headline": "How Creed is taking over as the Cincinnati Bengals' go-to locker room soundtrack",
-      "line": "ESPN",
-      "time": "2026-12-16T18:52:38+03:00",
-      "category": "رياضة",
-      "url": "https://www.espn.com/nfl/story/_/id/50792345/cincinnati-bengals-creed-locker-room-anthem"
     },
     {
       "headline": "Robert Downey Jr. going heel in 'Avengers: Doomsday' has WWE parallels",
@@ -638,13 +855,6 @@
       "url": "https://www.theguardian.com/sport/2026/dec/16/young-australian-paceman-mahli-beardman-bought-for-750000-in-ipl-auction"
     },
     {
-      "headline": "Welsh cycling unhappy at Commonwealths omission",
-      "line": "BBC Sport",
-      "time": "2026-12-16T18:42:36+03:00",
-      "category": "رياضة",
-      "url": "https://www.bbc.co.uk/sport/cycling/articles/c6y0xeewl2peo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "headline": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
       "line": "The Guardian",
       "time": "2026-12-16T18:36:32+03:00",
@@ -652,25 +862,11 @@
       "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount"
     },
     {
-      "headline": "Matchup rankings for Week 15: Should you trust Richardson, Smith, Prescott?",
-      "line": "ESPN",
-      "time": "2026-12-16T18:27:58+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
-    },
-    {
       "headline": "Batter McKinney ruled out of England tour",
       "line": "BBC Sport",
       "time": "2026-12-16T18:26:19+03:00",
       "category": "رياضة",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Wetzel: Texas Tech, Thomas Castellanos and the biggest eligibility battle of them all",
-      "line": "ESPN",
-      "time": "2026-12-16T18:25:59+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/college-football/story/_/id/50794693/texas-tech-thomas-castellanos-ineligible-playoff"
     },
     {
       "headline": "NBA buzz: Latest news, updates and intel for the season",
@@ -736,7 +932,7 @@
       "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
     },
     {
-      "headline": "Arsenal won Premier League in 2025-26 despite also heading top-tier injury table",
+      "headline": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
       "line": "The Guardian",
       "time": "2026-12-16T18:00:42+03:00",
       "category": "كرة القدم",
@@ -750,11 +946,11 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "headline": "CJ Carr to the Falcons? Yates predicts every Round 1 pick in his new 2027 NFL mock draft",
-      "line": "ESPN",
-      "time": "2026-12-16T17:50:07+03:00",
+      "headline": "'He doesn't fancy this!' - Doets wins 27-dart leg after THREE visits to madhouse!",
+      "line": "Sky Sports",
+      "time": "2026-12-16T17:51:00+03:00",
       "category": "رياضة",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions"
+      "url": "https://www.skysports.com/watch/video/13624500/world-darts-championship-kevin-doets-wins-scrappy-27-dart-leg"
     },
     {
       "headline": "Hall and Robinson among Man Utd January targets but not Balogun",
@@ -818,13 +1014,6 @@
       "time": "2026-12-16T17:12:48+03:00",
       "category": "رياضة",
       "url": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket"
-    },
-    {
-      "headline": "The fight life of Celtics coach Joe Mazzulla",
-      "line": "ESPN",
-      "time": "2026-12-16T17:11:10+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
     },
     {
       "headline": "When is the EFL Cup semi-final draw?",
@@ -974,13 +1163,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/ckregy41np91o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "headline": "World Championship LIVE! Rock in big trouble after Doets, Owen win",
-      "line": "Sky Sports",
-      "time": "2026-12-16T16:10:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace"
-    },
-    {
       "headline": "Newcastle United announce plan to build new stadium",
       "line": "BBC Sport",
       "time": "2026-12-16T16:03:29+03:00",
@@ -1000,13 +1182,6 @@
       "time": "2026-12-16T15:51:29+03:00",
       "category": "رياضة",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6p3eg0vp870o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Dodgers' dynasty over? Plus, big moves by Padres ... and Rockies?",
-      "line": "ESPN",
-      "time": "2026-12-16T15:31:16+03:00",
-      "category": "رياضة",
-      "url": "https://www.espn.com/mlb/story/_/id/50780270/nl-west-dodgers-padres-giants-diamondbacks-rockies"
     },
     {
       "headline": "McIlroy to design 2031 Ryder Cup course in Spain",
@@ -1051,186 +1226,11 @@
       "url": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "headline": "Irving looks set to retire at the age of 24",
-      "line": "Sky Sports",
-      "time": "2026-12-16T15:01:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/nfl/news/12040/13624434/bucky-irving-tampa-bay-buccaneers-running-back-looks-set-to-retire-closing-a-chapter-that-meant-everything-to-me"
-    },
-    {
       "headline": "Newcastle to explore development of new 'world-class' stadium",
       "line": "Sky Sports",
       "time": "2026-12-16T15:00:00+03:00",
       "category": "كرة القدم",
       "url": "https://www.skysports.com/football/news/12040/13624403/newcastle-united-have-revealed-plans-to-explore-building-a-new-world-class-stadium-to-replace-st-james-park"
-    },
-    {
-      "headline": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
-      "line": "ESPN",
-      "time": "2026-12-16T14:45:55+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland"
-    },
-    {
-      "headline": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-      "line": "ESPN",
-      "time": "2026-12-16T14:45:48+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee"
-    },
-    {
-      "headline": "Man City reach Carabao Cup semifinals -- and it might mean more than any Premier League result",
-      "line": "ESPN",
-      "time": "2026-12-16T14:45:22+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment"
-    },
-    {
-      "headline": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-      "line": "BBC Sport",
-      "time": "2026-12-16T14:31:58+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Wilder 'doesn't want to accept retirement'",
-      "line": "Sky Sports",
-      "time": "2026-12-16T13:57:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/boxing/news/12040/13624414/deontay-wilder-doesnt-want-to-accept-retirement-despite-crushing-defeat-to-martin-bakole-in-cardiff"
-    },
-    {
-      "headline": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
-      "line": "The Guardian",
-      "time": "2026-12-16T13:00:35+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community"
-    },
-    {
-      "headline": "'We're not at our top yet' - Timber signs new Arsenal contract",
-      "line": "Sky Sports",
-      "time": "2026-12-16T13:00:00+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.skysports.com/football/news/12040/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners"
-    },
-    {
-      "headline": "Boxer Khelif wins first fight since Olympic controversy",
-      "line": "BBC Sport",
-      "time": "2026-12-16T12:35:20+03:00",
-      "category": "رياضة",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Baker becomes IPL's most expensive England player & Stokes returns",
-      "line": "BBC Sport",
-      "time": "2026-12-16T12:14:47+03:00",
-      "category": "رياضة",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Injuries decimate Australia & NZ for second Test",
-      "line": "BBC Sport",
-      "time": "2026-12-16T12:13:43+03:00",
-      "category": "رياضة",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Bavuma back to lead South Africa vs England with Pretorius called up",
-      "line": "Sky Sports",
-      "time": "2026-12-16T12:10:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/cricket/news/12040/13624362/south-africa-vs-england-temba-bavuma-returns-from-injury-as-lhuan-dre-pretorius-is-brought-in-for-first-test"
-    },
-    {
-      "headline": "Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
-      "line": "The Guardian",
-      "time": "2026-12-16T12:00:34+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.theguardian.com/football/2026/dec/16/lionel-messi-statistics-leaders-mls-gradient"
-    },
-    {
-      "headline": "The Knicks waited 53 years for a championship. How did it all go wrong so quickly?",
-      "line": "The Guardian",
-      "time": "2026-12-16T12:00:33+03:00",
-      "category": "كرة السلة",
-      "url": "https://www.theguardian.com/sport/2026/dec/16/new-york-knicks-nba-title-defense-hangover-james-dolan-controversy"
-    },
-    {
-      "headline": "No win in nine - can O'Neil save big-spending Ipswich?",
-      "line": "BBC Sport",
-      "time": "2026-12-16T11:23:02+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Stokes signed by IPL's Kolkata Knight Riders for £1.2m",
-      "line": "Sky Sports",
-      "time": "2026-12-16T11:23:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/cricket/news/12040/13624328/ben-stokes-signed-by-indian-premier-leagues-kolkata-knight-riders-for-1-2m-nice-to-have-more-freedom"
-    },
-    {
-      "headline": "Butch Harmon reduced to tears after surprise entrance to World Golf Hall of Fame",
-      "line": "Sky Sports",
-      "time": "2026-12-16T11:02:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/watch/video/13624322/butch-harmon-reduced-to-tears-after-surprise-entrance-to-world-golf-hall-of-fame"
-    },
-    {
-      "headline": "Do Liverpool have a big enough squad to compete on all fronts?",
-      "line": "The Guardian",
-      "time": "2026-12-16T11:00:32+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta"
-    },
-    {
-      "headline": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
-      "line": "The Guardian",
-      "time": "2026-12-16T11:00:32+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge"
-    },
-    {
-      "headline": "Elvis quits Dundee: Who could replace him?",
-      "line": "BBC Sport",
-      "time": "2026-12-16T11:00:00+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pthpm5?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "How Man Utd youngsters can help first-team situation",
-      "line": "BBC Sport",
-      "time": "2026-12-16T10:52:48+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Cacace and his 'dream team' a match made in heaven",
-      "line": "BBC Sport",
-      "time": "2026-12-16T10:51:25+03:00",
-      "category": "رياضة",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Rangers midfielder Neil set for two months out - gossip",
-      "line": "BBC Sport",
-      "time": "2026-12-16T10:45:30+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxzd967z0vj3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "line": "BBC Sport",
-      "time": "2026-12-16T10:28:27+03:00",
-      "category": "كرة القدم",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "headline": "Jokic and Morant EJECTED after starting on-court BRAWL!",
-      "line": "Sky Sports",
-      "time": "2026-12-16T10:28:00+03:00",
-      "category": "رياضة",
-      "url": "https://www.skysports.com/watch/video/13624312/nikola-jokic-vs-ja-morant-ejected-after-starting-on-court-brawl"
     },
     {
       "headline": "برشلونة × ريال سوسيداد — الدوري الإسباني",
@@ -1348,20 +1348,20 @@
       "category": "كرة اليد"
     },
     {
-      "headline": "تقدير الطقس في الرمثا عند ٧ م",
-      "line": "تقدير النموذج عند ٧ م: غائم، ١٠.١° والمحسوسة ٨.٥°؛ رياح شمالية غربية ٦.٣ كم/س وهبات ١٥.٨ كم/س — Open-Meteo.com",
-      "time": "2026-12-16T19:00:00+03:00",
+      "headline": "تقدير الطقس في الرمثا عند ٩ م",
+      "line": "تقدير النموذج عند ٩ م: غائم، ٩.٤° والمحسوسة ٨.٣°؛ رياح جنوبية شرقية ٢.٤ كم/س وهبات ٤ كم/س — Open-Meteo.com",
+      "time": "2026-12-16T21:00:00+03:00",
       "category": "طقس"
     },
     {
       "headline": "توقع الساعات المقبلة في الرمثا",
-      "line": "زخات مطر محتملة عند ٨ م: ٩.٩° واحتمال ١٠٪؛ ثم غائم عند ٩ و١٠ م بدرجتي ٩.٦° و٩.٣° واحتمال ٥٪ — Open-Meteo.com",
-      "time": "2026-12-16T20:00:00+03:00",
+      "line": "غائم عند ١٠ م: ٩°، وعند ١١ م: ٨.٩° مع احتمال المطر ٥–١٠٪؛ بعد منتصف الليل غائم بدرجة ٩° دون هطول متوقع — Open-Meteo.com",
+      "time": "2026-12-16T22:00:00+03:00",
       "category": "طقس"
     },
     {
       "headline": "توقع الأيام المقبلة في الرمثا",
-      "line": "الأربعاء ١٦ كانون الأول: ٧–١٤° وغائم، احتمال الهطول ١٨٪ (٠.١ مم) وهبات حتى ٢٢ كم/س؛ الخميس ١٧ كانون الأول: ٦–١١° وزخات مطر محتملة، احتمال الهطول ٤٣٪ (١.٥ مم) وهبات حتى ٥٢ كم/س؛ الجمعة ١٨ كانون الأول: ٥–١٣° وغائم جزئياً، دون هطول متوقع — Open-Meteo.com",
+      "line": "الأربعاء ١٦ كانون الأول: ٧–١٤° وغائم، احتمال الهطول ١٨٪ (٠.١ مم) وهبات حتى ٢٢ كم/س؛ الخميس ١٧ كانون الأول: ٦–١١° وزخات مطر محتملة، احتمال الهطول ٤٣٪ (٠.٥ مم) وهبات حتى ٥٢ كم/س؛ الجمعة ١٨ كانون الأول: ٥–١٣° وغائم جزئياً، دون هطول متوقع — Open-Meteo.com",
       "category": "طقس"
     }
   ]
