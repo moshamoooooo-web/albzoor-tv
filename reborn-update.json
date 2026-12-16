@@ -1,10 +1,10 @@
 {
- "versionCode": 176,
- "versionName": "1.0.176",
+ "versionCode": 177,
+ "versionName": "1.0.177",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "21edd66e42b29d37491117f8634bb43f94a1015039ab8f427bd1e4d6aec2af18",
- "size": 5678532,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.176/ALBZOOR-TV-1.0.176-code176.apk",
- "notes": "مربع التأخير صار ثلاث صفوف بزر افتراضي أحمر. مفتاح الحجب صار يقولك شو بيعمل بالضبط. ومفتاح الوسيط مطفّي من الأول: إذا فتحته إنت بيقولك بخط كبير إنه صاحب الوسيط بيشوف يوزرك وباسوردك، وبضغطة OK بيوقف.",
- "feedRevision": 151
+ "sha256": "3d1f50de0a7e2fa32b50c13721af21097f5dcf8a4563eedaa7ffd09aa5b660b0",
+ "size": 5681744,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.177/ALBZOOR-TV-1.0.177-code177.apk",
+ "notes": "الأزرار بترجع بعد ما تقلب، والكارت بيطلع وقت ما تبدّل القناة، والعمود ما بيفضى لما ترجع من الشاشة الكبيرة.",
+ "feedRevision": 152
 }
