@@ -1,10 +1,10 @@
 {
- "versionCode": 177,
- "versionName": "1.0.177",
+ "versionCode": 178,
+ "versionName": "1.0.178",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "3d1f50de0a7e2fa32b50c13721af21097f5dcf8a4563eedaa7ffd09aa5b660b0",
- "size": 5681744,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.177/ALBZOOR-TV-1.0.177-code177.apk",
- "notes": "الأزرار بترجع بعد ما تقلب، والكارت بيطلع وقت ما تبدّل القناة، والعمود ما بيفضى لما ترجع من الشاشة الكبيرة.",
- "feedRevision": 152
+ "sha256": "67a140b3856e7f746fd82aaa8bdf5ea7b369535a30c50c618f2cf3661214787f",
+ "size": 5682340,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.178/ALBZOOR-TV-1.0.178-code178.apk",
+ "notes": "صف الأصوات A / CC / دبلجة بيضل ظاهر وقت ما إنت واقف عليه: يمين ويسار بيمشوك بين الأزرار، وفوق بيرجعك عالصورة. ولما تكون عالصورة، تحت و CH+/CH- بيقلبوا قنوات متل العادة. وشريط الأخبار ما عاد يرجع من أول خبر كل ما تقلب قناة أو تفتح INFO، وصار يمشي لحد ١٠٠٠ خبر. وتأخير الترجمة ضل بالصندوق كصف رابع.",
+ "feedRevision": 153
 }
