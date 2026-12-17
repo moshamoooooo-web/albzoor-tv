@@ -1,10 +1,10 @@
 {
- "versionCode": 186,
- "versionName": "1.0.186",
+ "versionCode": 187,
+ "versionName": "1.0.187",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "bd2e2a7fbf07ad62cb31773c26987b87acd1821aefa07ce1cb2fb84e2394ce48",
- "size": 24359452,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.186/ALBZOOR-TV-1.0.186-code186.apk",
- "notes": "• الاستيراد: البطاقة اللي رابطها get.php صارت تُقرأ حساب Xtream وتُفحص بقناة حقيقية، وتُحفظ بالصيغة اللي تفتح فعلاً.\n• الاستيراد: الزر رجع «حفظ الحسابات العاملة»، وما عاد حساب ينحسب «غير مؤكد» لأنه ما انقرأ.\n• الاستيراد: سقف زمني للفحص، وما بعد السقف يُعلَّم «لم يُفحص» ويُحفظ.\n• الاستقرار: إذا خرج التطبيق بغير طبيعي، المرة الجاية يفتح بوضع آمن ويكتب سبب الخروج في التشخيص.\n• المظهر: تباين أوضح في الثيم السادس.",
- "feedRevision": 159
+ "sha256": "1032e100d4f0a3b38682c8e9e9c24331e11a8ed847d6113af4fb0cb294b23b98",
+ "size": 24359551,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.187/ALBZOOR-TV-1.0.187-code187.apk",
+ "notes": "• المعاينة: التطبيق ما عاد يخرج عند فتح قناة في نافذة المعاينة. فك ترميز آمن في المعاينة وحدها، وربط السطح بعد جاهزيته، ومشغّل واحد، وأي خطأ يضل داخل المربع.\n• الاستيراد: كما في 186، بطاقات get.php تُقرأ حساب Xtream وتُفحص بقناة، والزر «حفظ الحسابات العاملة».",
+ "feedRevision": 160
 }
