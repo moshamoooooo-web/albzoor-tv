@@ -1,0 +1,10 @@
+{
+ "versionCode": 188,
+ "versionName": "1.0.188",
+ "packageName": "dev.albzoor.tv.reborn",
+ "sha256": "c972160132add0dfa1ac240a95e7f8426e1fdc2ac505a2eb027f32f17f413631",
+ "size": 24359718,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.188/ALBZOOR-TV-1.0.188-code188.apk",
+ "notes": "• التشخيص: شاشة «ملخص التشخيص» صارت تبدأ بـ«آخر خروج» — وقت الخروج ورمزه وأول عشرين سطراً من ملف الخروج، فإذا خرج التطبيق مرة أخرى يظهر السبب على الشاشة.\n• المعاينة: كما في 187، فك ترميز آمن في المعاينة وحدها، وربط السطح بعد جاهزيته، ومشغّل واحد، وأي خطأ يضل داخل المربع.",
+ "feedRevision": 161
+}
