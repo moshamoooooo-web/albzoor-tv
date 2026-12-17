@@ -1,10 +1,10 @@
 {
- "versionCode": 192,
- "versionName": "1.0.192",
+ "versionCode": 196,
+ "versionName": "1.0.196",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "f8e430aa488ce12c5ffbe8e9b2390a1c125accaa21f1abf2c12417c3c22d0a00",
- "size": 24366576,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.192/ALBZOOR-TV-1.0.192-code192.apk",
- "notes": "1.0.192 — التطبيق صار يسجّل وين بيوقف بالضبط:\n• بيكتب على القرص كل خطوة وهو عم يفتح قائمة القنوات — فإذا وقف، منعرف وين وقف مش منخمّن.\n• بيبعتلي آخر خمس خطوات عند الإقلاع: أسماء خطوات بس، بلا أي بيانات منك.\n• الإشارة صارت مرة واحدة لكل تشغيل، مش كل مرة تفتح فيها التطبيق.",
- "feedRevision": 164
+ "sha256": "3bf279a4cd0363e76e2f9b6b30470463cfbbfb17e6ce695a50d6c8bf91df8f8c",
+ "size": 24366584,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.196/ALBZOOR-TV-1.0.196-code196.apk",
+ "notes": "1.0.196 — إصلاح واحد:\n• مسح الحسابات صار آمن: قبل، كان ممكن حساب مجدول يكتب نفسه بعد المسح فترجع حسابات محذوفة. هلق المسح يمشي بترتيبه، والقارئ يشوف القائمة فاضية فوراً.",
+ "feedRevision": 165
 }
