@@ -1,10 +1,10 @@
 {
- "versionCode": 202,
- "versionName": "1.0.202",
+ "versionCode": 203,
+ "versionName": "1.0.203",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "ffb898bd736b2aa9e02d8387db7ea130a0aa5c5705c3afc90e2d4cec84cf9d7e",
- "size": 24373004,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.202/ALBZOOR-TV-1.0.202-code202.apk",
- "notes": "1.0.202 — إصلاح سبب الخروج:\n• الحوار اللي كان ينفتح بعد ما تسكّر الشاشة — وهو سبب الخروج — ما عاد ينفتح إلا والشاشة حيّة، وكل المهام المجدولة بتتلغى لما تطلع من الشاشة.\n• ومعها كل إصلاحات 201: قارئ الملفات (الحساب الشغّال بينحفظ، التاريخ وعدد القنوات على البطاقة، السقف نسبة)، والخلفية ما عادت تتفكّ كاملة، وتسجيل من أول الإقلاع.",
- "feedRevision": 168
+ "sha256": "9bb0ef4cf4460dfc4265a48b258b3547ae5ce14222c0ce9c845eb1e55391367b",
+ "size": 24373608,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.203/ALBZOOR-TV-1.0.203-code203.apk",
+ "notes": "نسخة تسجّل سبب إغلاق النظام من نفسه، وتُخفّف الذاكرة. مش إصلاح مؤكد بعد — جرّبها وقللي.",
+ "feedRevision": 169
 }
