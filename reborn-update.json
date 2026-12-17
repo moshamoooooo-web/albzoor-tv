@@ -1,10 +1,10 @@
 {
- "versionCode": 191,
- "versionName": "1.0.191",
+ "versionCode": 192,
+ "versionName": "1.0.192",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "fdcd65fa36b5a24d78448acb2bf5f91317053bf1783df0eb41d2610f36f98193",
- "size": 24364425,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.191/ALBZOOR-TV-1.0.191-code191.apk",
- "notes": "1.0.191 — التطبيق صار يخبرنا بنفسه:\n• عند كل إقلاع يبعتلي رقم الإصدار ورمز سبب الخروج بس — بلا أي بيانات منك.\n• شاشة «آخر خروج» صارت تقول أي إصدار كان شغّال وقت الخروج، فما نخلط نسخة بنسخة.\n• إذا صار خطأ وأنت داخل قائمة القنوات، بينكتب السطر كامل بالسجل قبل ما يرجعك للشاشة اللي قبلها.\n• التشغيل ما تغيّر: VLC هو المحرك، والقائمة تفتح بلا تحميل.",
- "feedRevision": 163
+ "sha256": "f8e430aa488ce12c5ffbe8e9b2390a1c125accaa21f1abf2c12417c3c22d0a00",
+ "size": 24366576,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.192/ALBZOOR-TV-1.0.192-code192.apk",
+ "notes": "1.0.192 — التطبيق صار يسجّل وين بيوقف بالضبط:\n• بيكتب على القرص كل خطوة وهو عم يفتح قائمة القنوات — فإذا وقف، منعرف وين وقف مش منخمّن.\n• بيبعتلي آخر خمس خطوات عند الإقلاع: أسماء خطوات بس، بلا أي بيانات منك.\n• الإشارة صارت مرة واحدة لكل تشغيل، مش كل مرة تفتح فيها التطبيق.",
+ "feedRevision": 164
 }
