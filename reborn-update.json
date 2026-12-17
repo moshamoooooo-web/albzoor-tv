@@ -1,10 +1,10 @@
 {
- "versionCode": 182,
- "versionName": "1.0.182",
+ "versionCode": 184,
+ "versionName": "1.0.184",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "66410815b21da2a4d77cdb9b48f226b5424d18fa50b6a51ed23dc7ccb7e0c5b9",
- "size": 24353191,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.182/ALBZOOR-TV-1.0.182-code182.apk",
- "notes": "نسخة 1.0.182: محرّك تشغيل جديد (libVLC) بيرجع لحاله للمحرّك القديم إذا ما نفع، والتطبيق بيكمّل من حيث وقفت، وفي منتقي مواسم، ولوحة مفاتيح للريموت، وقفل PIN، وترتيب الأقسام صار محفوظ.",
- "feedRevision": 156
+ "sha256": "90cfc762175d73006153a940cb69065e1c913edc08065605161b6a9339871ecf",
+ "size": 24353637,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.184/ALBZOOR-TV-1.0.184-code184.apk",
+ "notes": "نسخة 1.0.184: إصلاحات على محرّك التشغيل libVLC، وعلى الثيمات، وعلى الشاشة الرئيسية، وعلى صندوق التأخير والأصوات، وعلى مشغّل التريلر.",
+ "feedRevision": 157
 }
