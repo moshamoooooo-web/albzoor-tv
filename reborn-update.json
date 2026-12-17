@@ -1,10 +1,10 @@
 {
- "versionCode": 180,
- "versionName": "1.0.180",
+ "versionCode": 182,
+ "versionName": "1.0.182",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "64dfa9f0da1f1081a3790f559d35324bd9c124f66b88851fe15565ca5ac85e34",
- "size": 5687468,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.180/ALBZOOR-TV-1.0.180-code180.apk",
- "notes": "صار في جدول برامج: من القائمة المباشرة أو من قائمة أي قناة بتفتح جدول اليوم، صف لكل قناة وبرامجها بالساعة، واللي على الهوا معلّم. اضغط على برنامج فات وبيشتغل من الأرشيف إذا القناة إلها أرشيف، وإذا لسا ما بلش بيوديك على القناة. والأرشيف صار يشتغل متل الفيلم: توقف وتقدّم وتأخّر، وما بيطلعك من القناة إذا ضغطت القنوات. والتريلر صار يشتغل جوّا التطبيق بدل ما يطلعك على يوتيوب.",
- "feedRevision": 155
+ "sha256": "66410815b21da2a4d77cdb9b48f226b5424d18fa50b6a51ed23dc7ccb7e0c5b9",
+ "size": 24353191,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.182/ALBZOOR-TV-1.0.182-code182.apk",
+ "notes": "نسخة 1.0.182: محرّك تشغيل جديد (libVLC) بيرجع لحاله للمحرّك القديم إذا ما نفع، والتطبيق بيكمّل من حيث وقفت، وفي منتقي مواسم، ولوحة مفاتيح للريموت، وقفل PIN، وترتيب الأقسام صار محفوظ.",
+ "feedRevision": 156
 }
