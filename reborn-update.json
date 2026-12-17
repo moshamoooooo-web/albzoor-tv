@@ -1,10 +1,10 @@
 {
- "versionCode": 184,
- "versionName": "1.0.184",
+ "versionCode": 185,
+ "versionName": "1.0.185",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "90cfc762175d73006153a940cb69065e1c913edc08065605161b6a9339871ecf",
- "size": 24353637,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.184/ALBZOOR-TV-1.0.184-code184.apk",
- "notes": "نسخة 1.0.184: إصلاحات على محرّك التشغيل libVLC، وعلى الثيمات، وعلى الشاشة الرئيسية، وعلى صندوق التأخير والأصوات، وعلى مشغّل التريلر.",
- "feedRevision": 157
+ "sha256": "7efd448f62da5b4f7e3ed160eb8845f3b3b6d1c3c9d0bd7ca9fccea77fbabc2f",
+ "size": 24356309,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.185/ALBZOOR-TV-1.0.185-code185.apk",
+ "notes": "• النوافذ: الضغط على أي صف في أي نافذة ينفّذ فتحه. زر «حول التطبيق» و«تحديث التطبيق» صارا يعملان.\n• الاستيراد: البطاقة التي رابطها get.php تُحفظ كقائمة M3U وتُجرَّب، ولا تُرفض لأن المزوّد يرفض player_api.\n• الاستيراد: الحسابات غير المؤكدة تُحفظ افتراضياً وتُعدّ منفصلة، فلا يضيع حساب ظننته عاملاً.\n• الاستيراد: عدّاد الحسابات يعرض أرقامه الحقيقية بدل الأصفار.\n• المظهر: تباين أوضح في الثيم السادس.",
+ "feedRevision": 158
 }
