@@ -1,10 +1,10 @@
 {
- "versionCode": 203,
- "versionName": "1.0.203",
+ "versionCode": 204,
+ "versionName": "1.0.204",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "9bb0ef4cf4460dfc4265a48b258b3547ae5ce14222c0ce9c845eb1e55391367b",
- "size": 24373608,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.203/ALBZOOR-TV-1.0.203-code203.apk",
- "notes": "نسخة تسجّل سبب إغلاق النظام من نفسه، وتُخفّف الذاكرة. مش إصلاح مؤكد بعد — جرّبها وقللي.",
- "feedRevision": 169
+ "sha256": "a09ac629a9d05b8f50a41e5379348a2bb0b756a886d0376e6f1665b4918ad0ee",
+ "size": 24384078,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.204/ALBZOOR-TV-1.0.204-code204.apk",
+ "notes": "النواة الجديدة: إقلاع، داشبورد، قائمتين، ومشغّل. الباقي بيجي بعد تجربتك.",
+ "feedRevision": 170
 }
