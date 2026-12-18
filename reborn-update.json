@@ -1,10 +1,10 @@
 {
- "versionCode": 210,
- "versionName": "1.0.210",
+ "versionCode": 213,
+ "versionName": "1.0.213",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "975b137bf84035a014217f6ee12b2d372ed2553d47c9e3c4f81a21329ecbb8ad",
- "size": 24378087,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.210/ALBZOOR-TV-1.0.210-code210.apk",
- "notes": "التهنيج: سطح المشغّل كان ينفصل وما حدا يرجّعه — هلق بيرجع. العمود الفاضي وتبديل الباقة أسرع. وصار التطبيق يقولك سبب أي إغلاق من النظام نفسه.",
- "feedRevision": 172
+ "sha256": "e8ac457248beade02b56a44e24145afc6bd640dd5f81efa659a68c35858bf41f",
+ "size": 24379729,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.213/ALBZOOR-TV-1.0.213-code213.apk",
+ "notes": "سبب الخروج: نافذة كانت تفتح بعد ما تروح الشاشة. صار محمي بكل مكان بالتطبيق.",
+ "feedRevision": 173
 }
