@@ -1,10 +1,10 @@
 {
- "versionCode": 223,
- "versionName": "1.0.223",
+ "versionCode": 224,
+ "versionName": "1.0.224",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "67dca6b9bde7bca168bbe29171895e6c9c9b1cfadc08bf21111dd97d6193281c",
- "size": 24380846,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.223/ALBZOOR-TV-1.0.223-code223.apk",
- "notes": "٢٢٣ — مربعات الصوت صارت تطلع فوق الصورة بس: قائمة الصوت، وبعدها لوحة التأخير بمكانها. الإعدادات كلها بانت بشاشة وحدة. وإصلاح البطء: القنوات تطلع أول ما تنخزّن، بلا انتظار.",
- "feedRevision": 182
+ "sha256": "aae5f893c7f4ffb5eff123484109e1c2bab59a1ef265e7bb21e5d54967560fcf",
+ "size": 24382336,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.224/ALBZOOR-TV-1.0.224-code224.apk",
+ "notes": "٢٢٤ — إصلاح البطء: التطبيق كان يضغط مخزن القنوات (VACUUM) بعد كل باقة، عشرات المرات خلال الاستيراد، والقراءة تتوقف وراها. هلأ الضغط مرة وحدة بآخر الاستيراد، والقنوات تطلع أول ما تنخزّن. وصار العدّاد يطابق عدد القنوات الي بتشوفها، وفي سطر قياس بشاشة «حول التطبيق».",
+ "feedRevision": 183
 }
