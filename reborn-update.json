@@ -1,10 +1,10 @@
 {
- "versionCode": 219,
- "versionName": "1.0.219",
+ "versionCode": 220,
+ "versionName": "1.0.220",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "329e8c46fa8baca9579300a727eaed9acee92b48a7970105cd226a121d22d0e6",
- "size": 24380347,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.219/ALBZOOR-TV-1.0.219-code219.apk",
- "notes": "قنوات الباقة تفتح فوراً، وسبب رفض كل حساب يبان في شاشة الفحص، والسطر الأخضر انشال. LibVLC رجع للتشغيل العادي فقط والمعاينة على Media3.",
- "feedRevision": 179
+ "sha256": "58df1e356d0c4aea386b5cc9328c6efa33006f6fadaf9f2c9a9f01ef9cc3076b",
+ "size": 24380348,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.220/ALBZOOR-TV-1.0.220-code220.apk",
+ "notes": "أُصلح مسار التشغيل: القناة الي تختارها تفتح، والمعاينة على Media3. LibVLC للتشغيل فقط.",
+ "feedRevision": 180
 }
