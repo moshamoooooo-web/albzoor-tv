@@ -1,10 +1,10 @@
 {
- "versionCode": 221,
- "versionName": "1.0.221",
+ "versionCode": 223,
+ "versionName": "1.0.223",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "619053a6315041aa79a08388b837669b85b2c8f4f1e27095af46fe07b3e26401",
- "size": 24380375,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.221/ALBZOOR-TV-1.0.221-code221.apk",
- "notes": "القناة الي تختارها تفتح، وقائمة الصوت (زر A) تطلع على LibVLC كمان، والمعاينة على Media3.",
- "feedRevision": 181
+ "sha256": "67dca6b9bde7bca168bbe29171895e6c9c9b1cfadc08bf21111dd97d6193281c",
+ "size": 24380846,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.223/ALBZOOR-TV-1.0.223-code223.apk",
+ "notes": "٢٢٣ — مربعات الصوت صارت تطلع فوق الصورة بس: قائمة الصوت، وبعدها لوحة التأخير بمكانها. الإعدادات كلها بانت بشاشة وحدة. وإصلاح البطء: القنوات تطلع أول ما تنخزّن، بلا انتظار.",
+ "feedRevision": 182
 }
