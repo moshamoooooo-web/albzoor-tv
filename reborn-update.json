@@ -1,10 +1,10 @@
 {
- "versionCode": 216,
- "versionName": "1.0.216",
+ "versionCode": 217,
+ "versionName": "1.0.217",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "65e55273d91c578ff37ba77aac578e08a0189a7678b701d1d7b09e3b8b8d2b74",
- "size": 24379718,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.216/ALBZOOR-TV-1.0.216-code216-rollback.apk",
- "notes": "رجوع إلى نسخة 213: الحسابات المحفوظة تفتح من جديد.",
- "feedRevision": 176
+ "sha256": "3edcf745e545a3ef1bc6e67420f2ae6781284e8659207ef22855958743942b24",
+ "size": 4415561,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.217/ALBZOOR-TV-1.0.217-code217.apk",
+ "notes": "أُزيل LibVLC نهائياً: الحجم ٤ ميغا بدل ٢٤، والمشغّل Media3 وحده.",
+ "feedRevision": 177
 }
