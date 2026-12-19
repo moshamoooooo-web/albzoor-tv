@@ -1,10 +1,10 @@
 {
- "versionCode": 213,
- "versionName": "1.0.213",
+ "versionCode": 214,
+ "versionName": "1.0.214",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "e8ac457248beade02b56a44e24145afc6bd640dd5f81efa659a68c35858bf41f",
- "size": 24379729,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.213/ALBZOOR-TV-1.0.213-code213.apk",
- "notes": "سبب الخروج: نافذة كانت تفتح بعد ما تروح الشاشة. صار محمي بكل مكان بالتطبيق.",
- "feedRevision": 173
+ "sha256": "9d558a360820ba3f1191a87987ddf303e255a81567a3fa22075df6ff579ff03c",
+ "size": 3153266,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.214/ALBZOOR-TV-1.0.214-code214-final.apk",
+ "notes": "نسخة جديدة: قاعدة ٥٠ مع ميزات ٢١٣ — الموجز، لوحة التأخير وقائمة الصوت، استيراد zip وpdf، المسار المحمي على 403/451، ترتيب الباقات، قفل PIN، تشخيص القناة، الشاشة المقسومة، التعليق الصوتي، والمسح التلقائي للتخزين.",
+ "feedRevision": 174
 }
