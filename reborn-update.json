@@ -1,10 +1,10 @@
 {
- "versionCode": 217,
- "versionName": "1.0.217",
+ "versionCode": 218,
+ "versionName": "1.0.218",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "3edcf745e545a3ef1bc6e67420f2ae6781284e8659207ef22855958743942b24",
- "size": 4415561,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.217/ALBZOOR-TV-1.0.217-code217.apk",
- "notes": "أُزيل LibVLC نهائياً: الحجم ٤ ميغا بدل ٢٤، والمشغّل Media3 وحده.",
- "feedRevision": 177
+ "sha256": "a9caa1c264194d75a8ee7bd6cff2955e1e64d84dd4bd9c6026fb599a1eb35304",
+ "size": 4416242,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.218/ALBZOOR-TV-1.0.218-code218.apk",
+ "notes": "سبب رفض كل حساب صار يبان في شاشة الفحص، والسطر الأخضر انشال، وقنوات الباقة تفتح فوراً بلا انتظار.",
+ "feedRevision": 178
 }
