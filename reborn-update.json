@@ -1,10 +1,10 @@
 {
- "versionCode": 215,
- "versionName": "1.0.215",
+ "versionCode": 216,
+ "versionName": "1.0.216",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "0b3baf00a07de5c541443886f3380550cd18ff38bc65659ad9600af2378a65d0",
- "size": 3153097,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.215/ALBZOOR-TV-1.0.215-code215.apk",
- "notes": "إصلاح: الحسابات المحفوظة صارت تفتح من جديد. المسح التلقائي ما بقى يشتغل وقت فتح الحساب.",
- "feedRevision": 175
+ "sha256": "65e55273d91c578ff37ba77aac578e08a0189a7678b701d1d7b09e3b8b8d2b74",
+ "size": 24379718,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.216/ALBZOOR-TV-1.0.216-code216-rollback.apk",
+ "notes": "رجوع إلى نسخة 213: الحسابات المحفوظة تفتح من جديد.",
+ "feedRevision": 176
 }
