@@ -1,10 +1,10 @@
 {
- "versionCode": 228,
- "versionName": "1.0.228",
+ "versionCode": 229,
+ "versionName": "1.0.229",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "fa41da4d50ef5c743b49b1d77fec0213d62747eaeef159ae359ef48695e66ddb",
- "size": 24384067,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.228/ALBZOOR-228.apk",
- "notes": "1.0.228\n• عمود القنوات: الباقة اللي تقف عليها تنفتح فوراً إذا الاستيراد مشغول بغيرها.\n• إذا الاستيراد عم يشتغل على نفس الباقة، العمود بينضم وبيستنى التزامها بدل ما يستنى دوره.\n• الاستيراد ما بينقتل لما تختار باقة، وبيكمل لباقي الباقات.",
- "feedRevision": 187
+ "sha256": "ff42013ebbaa862999755d70e53c68b02d6f2c5dd71b0e54ddd60652f43e0d0a",
+ "size": 24384305,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.229/ALBZOOR-229.apk",
+ "notes": "إصلاح خروج التطبيق أثناء التنقل بين الباقات: صار يستخدم اتصالاً واحداً بدل فتح اتصال جديد لكل باقة، ويغلقه عند تغيير الباقة، فلا تتراكم الذاكرة.",
+ "feedRevision": 188
 }
