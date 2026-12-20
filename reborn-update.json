@@ -1,10 +1,10 @@
 {
- "versionCode": 226,
- "versionName": "1.0.226",
+ "versionCode": 228,
+ "versionName": "1.0.228",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "cbbc74b3dd686ca66695502874683ddc8d0c79e0a886f2a8bef1cae35af3a046",
- "size": 24383193,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.226/ALBZOOR-226.apk",
- "notes": "1.0.226\n• «نت ضعيف» صار له زر منفصل بالإعدادات. لما تفعّله يزيد مخزن التشغيل عند بدء القناة المباشرة، تا يقل التقطيع.\n• ملفات الاستيراد المزخرفة (تطويل وتشكيل ورسوم وفواصل) صارت تنقرأ عادي، والملف اللي كان يطلع «غير مفهوم» بيمشي.\n• سطور «غير مفهوم» صارت محدودة بعشرين، ومعها سبب الرفض لكل سطر.\n• توقف التطبيق عند الفتح لما الرمز مفعّل — مصلّح.",
- "feedRevision": 184
+ "sha256": "fa41da4d50ef5c743b49b1d77fec0213d62747eaeef159ae359ef48695e66ddb",
+ "size": 24384067,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.228/ALBZOOR-228.apk",
+ "notes": "1.0.228\n• عمود القنوات: الباقة اللي تقف عليها تنفتح فوراً إذا الاستيراد مشغول بغيرها.\n• إذا الاستيراد عم يشتغل على نفس الباقة، العمود بينضم وبيستنى التزامها بدل ما يستنى دوره.\n• الاستيراد ما بينقتل لما تختار باقة، وبيكمل لباقي الباقات.",
+ "feedRevision": 185
 }
