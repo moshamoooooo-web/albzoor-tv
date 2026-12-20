@@ -1,10 +1,10 @@
 {
- "versionCode": 229,
- "versionName": "1.0.229",
+ "versionCode": 231,
+ "versionName": "1.0.231",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "ff42013ebbaa862999755d70e53c68b02d6f2c5dd71b0e54ddd60652f43e0d0a",
- "size": 24384305,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.229/ALBZOOR-229.apk",
- "notes": "إصلاح خروج التطبيق أثناء التنقل بين الباقات: صار يستخدم اتصالاً واحداً بدل فتح اتصال جديد لكل باقة، ويغلقه عند تغيير الباقة، فلا تتراكم الذاكرة.",
- "feedRevision": 188
+ "sha256": "25c0330d3b7c38ca17235dfe4f23b77f81c54f11518c12319f7512f16582ff7b",
+ "size": 24390607,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.231/ALBZOOR-231.apk",
+ "notes": "- عمود القنوات: بتطلع القنوات كلها مع بعض بعد ما يخلص تحميل القسم.\n- خيار جديد بالإعدادات: «عرض القنوات أولاً بأول» (مطفي افتراضياً).",
+ "feedRevision": 189
 }
