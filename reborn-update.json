@@ -1,10 +1,10 @@
 {
- "versionCode": 231,
- "versionName": "1.0.231",
+ "versionCode": 232,
+ "versionName": "1.0.232",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "25c0330d3b7c38ca17235dfe4f23b77f81c54f11518c12319f7512f16582ff7b",
- "size": 24390607,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.231/ALBZOOR-231.apk",
- "notes": "- عمود القنوات: بتطلع القنوات كلها مع بعض بعد ما يخلص تحميل القسم.\n- خيار جديد بالإعدادات: «عرض القنوات أولاً بأول» (مطفي افتراضياً).",
- "feedRevision": 189
+ "sha256": "2d5a44dab24e953257ff10c697b27e8d5da9407177da1d167ba49fa8d817b58a",
+ "size": 24391004,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.232/ALBZOOR-232.apk",
+ "notes": "- التطبيق ما يعطّل تحميل القسم لما تفتح باقة.\n- الباقة اللي تفتحها تاخد وقتها الكافي بدل ما تنقطع بعد ٥ ثواني.",
+ "feedRevision": 190
 }
