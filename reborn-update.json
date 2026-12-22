@@ -1,10 +1,10 @@
 {
-  "versionCode": 237,
-  "versionName": "1.0.237",
+  "versionCode": 239,
+  "versionName": "1.0.239",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "2ab7beb9fd97f9636e1c5b11202e414207fb730fe000daad1fbae3d183424273",
-  "size": 24394412,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.237/ALBZOOR-237.apk",
-  "notes": "- إصلاح: التصفح بعد الصف ١٠٠ كان يوقف بصمت — صار يكمل.\n- أي خطأ في صفحة قنوات ما يجمّد العمود بعد اليوم.",
-  "feedRevision": 192
+  "sha256": "f3c99dd7521b92e8dea0d00e461ec6f87d700988c4a6fc3286891ecbd81727e1",
+  "size": 30119110,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.239/ALBZOOR-239.apk",
+  "notes": "- إصلاح فتح قنوات الباقات عند التموضع (تحسن كبير بالسرعة).\n- إصلاح فتح القناة بالمعاينة وملء الشاشة وتأخير OK.\n- إصلاح أيقونة التطبيق على شاشة التلفزيون.",
+  "feedRevision": 193
 }
