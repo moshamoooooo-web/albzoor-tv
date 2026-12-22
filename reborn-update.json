@@ -1,10 +1,10 @@
 {
-  "versionCode": 233,
-  "versionName": "1.0.233",
+  "versionCode": 237,
+  "versionName": "1.0.237",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "d9237ce5411b8eb6c9d6285df4f7610625e86c2435b5e61ac737ece3c4cf4412",
-  "size": 24392412,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.233/ALBZOOR-233.apk",
-  "notes": "- عمود القنوات: العدد كامل من أول لحظة، والتنقل بين الباقات أسرع.\n- الاختيارات صارت محسوبة مرة وحدة، والشغل الثقيل انشال من الرسم.",
-  "feedRevision": 191
+  "sha256": "2ab7beb9fd97f9636e1c5b11202e414207fb730fe000daad1fbae3d183424273",
+  "size": 24394412,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.237/ALBZOOR-237.apk",
+  "notes": "- إصلاح: التصفح بعد الصف ١٠٠ كان يوقف بصمت — صار يكمل.\n- أي خطأ في صفحة قنوات ما يجمّد العمود بعد اليوم.",
+  "feedRevision": 192
 }
