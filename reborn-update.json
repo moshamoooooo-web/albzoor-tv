@@ -1,10 +1,10 @@
 {
-  "versionCode": 239,
-  "versionName": "1.0.239",
+  "versionCode": 240,
+  "versionName": "1.0.240",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "f3c99dd7521b92e8dea0d00e461ec6f87d700988c4a6fc3286891ecbd81727e1",
-  "size": 30119110,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.239/ALBZOOR-239.apk",
-  "notes": "- إصلاح فتح قنوات الباقات عند التموضع (تحسن كبير بالسرعة).\n- إصلاح فتح القناة بالمعاينة وملء الشاشة وتأخير OK.\n- إصلاح أيقونة التطبيق على شاشة التلفزيون.",
-  "feedRevision": 193
+  "sha256": "a589962c5aabfebf55740708aef8c9f0d7d072c51fe01115a1ee8789125e6075",
+  "size": 30115014,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.240/ALBZOOR-240.apk",
+  "notes": "Rollback to 1.0.238 behaviour (channel opening), version bumped to 240 so the updater accepts it over 239.",
+  "feedRevision": 194
 }
