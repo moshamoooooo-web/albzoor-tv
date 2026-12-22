@@ -1,10 +1,10 @@
 {
- "versionCode": 232,
- "versionName": "1.0.232",
- "packageName": "dev.albzoor.tv.reborn",
- "sha256": "2d5a44dab24e953257ff10c697b27e8d5da9407177da1d167ba49fa8d817b58a",
- "size": 24391004,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.232/ALBZOOR-232.apk",
- "notes": "- التطبيق ما يعطّل تحميل القسم لما تفتح باقة.\n- الباقة اللي تفتحها تاخد وقتها الكافي بدل ما تنقطع بعد ٥ ثواني.",
- "feedRevision": 190
+  "versionCode": 233,
+  "versionName": "1.0.233",
+  "packageName": "dev.albzoor.tv.reborn",
+  "sha256": "d9237ce5411b8eb6c9d6285df4f7610625e86c2435b5e61ac737ece3c4cf4412",
+  "size": 24392412,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.233/ALBZOOR-233.apk",
+  "notes": "- عمود القنوات: العدد كامل من أول لحظة، والتنقل بين الباقات أسرع.\n- الاختيارات صارت محسوبة مرة وحدة، والشغل الثقيل انشال من الرسم.",
+  "feedRevision": 191
 }
