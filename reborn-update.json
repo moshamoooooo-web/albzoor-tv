@@ -1,10 +1,10 @@
 {
-  "versionCode": 240,
-  "versionName": "1.0.240",
+  "versionCode": 242,
+  "versionName": "1.0.242",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "2c98f4bb90998b588b783e91e3a30f34f02315493e28011991f5eac11441090f",
-  "size": 30110916,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.240/ALBZOOR-240.apk",
-  "notes": "Rollback to 1.0.238 behaviour (channel opening), version bumped to 240 so the updater accepts it over 239.",
-  "feedRevision": 195
+  "sha256": "9c3ec2435628d99c7717d3d64590fc4e3ddb07062255403ab3d2777759c7fd44",
+  "size": 30119108,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.242/ALBZOOR-242.apk",
+  "notes": "Deep storage slimming: 90MB disposable cap, only active account keeps full catalog, Xtream urls derived not stored, short scope keys, EPG window. Accounts/favourites/settings preserved; migration in background.",
+  "feedRevision": 197
 }
