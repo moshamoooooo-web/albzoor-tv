@@ -1,10 +1,10 @@
 {
-  "versionCode": 246,
-  "versionName": "1.0.246",
-  "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "b0e82bda12c4fce5693fdd1a81cca16f90e155b73eadb227cb8da5f686735929",
-  "size": 30127300,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.246/ALBZOOR-246.apk",
-  "notes": "Fix: 246 rebuilt from authentic 244 tree (245 was built from old 240 tree, DB downgrade broke saved accounts). Restores storage slimming/dictionary, translation/dubbing, short scope keys, DB v7; adds today-only news ticker with women's/global sport and navy-purple theme.",
-  "feedRevision": 201
+ "versionCode": 247,
+ "versionName": "1.0.247",
+ "packageName": "dev.albzoor.tv.reborn",
+ "sha256": "df782bc7055d2e207c227e383e0b366b83c405e8a474b4548d54371158d4fd34",
+ "size": 30127300,
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.247/ALBZOOR-247.apk",
+ "notes": "تنظيف تلقائي كامل وألوان الرئيسية من الصورة المختارة",
+ "feedRevision": 202
 }
