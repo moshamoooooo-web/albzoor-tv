@@ -1,10 +1,10 @@
 {
-  "versionCode": 243,
-  "versionName": "1.0.243",
+  "versionCode": 244,
+  "versionName": "1.0.244",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "54a4624f99393a5b21130c18c4337463cf24b67b3aa6a4157194da3a89d2161e",
+  "sha256": "2a3115ac414ed2701169db3d9c642fa44e9eb2abaefbdad76a6f103f150ded22",
   "size": 30119108,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.243/ALBZOOR-243.apk",
-  "notes": "Text translation completed: translation button defaults to Arabic text (Gemini Live), dubbing stays as a choice, no-key/errors shown in Arabic with key screen, dead on-device option hidden, live-translate setup simplified. Accounts/favourites/settings preserved.",
-  "feedRevision": 198
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.244/ALBZOOR-244.apk",
+  "notes": "Extra storage slimming: name dictionary + numeric ids for repeated catalog texts (verified migration, accounts/favourites/settings preserved), EPG window 3 days back + 2 ahead, logo cache cap 5MB, daily automatic cleanup prunes cache/guide/dictionary.",
+  "feedRevision": 199
 }
