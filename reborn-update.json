@@ -1,10 +1,10 @@
 {
-  "versionCode": 244,
-  "versionName": "1.0.244",
+  "versionCode": 245,
+  "versionName": "1.0.245",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "2a3115ac414ed2701169db3d9c642fa44e9eb2abaefbdad76a6f103f150ded22",
+  "sha256": "e4926fdecd475a037188a96dbb06409775df263707d806a5aa98e5bacb1c20ef",
   "size": 30119108,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.244/ALBZOOR-244.apk",
-  "notes": "Extra storage slimming: name dictionary + numeric ids for repeated catalog texts (verified migration, accounts/favourites/settings preserved), EPG window 3 days back + 2 ahead, logo cache cap 5MB, daily automatic cleanup prunes cache/guide/dictionary.",
-  "feedRevision": 199
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.245/ALBZOOR-245.apk",
+  "notes": "News ticker: today-only news (Asia/Amman), plentiful global sport with women's sport interleaved via Arabic RSS on the default feed, fixtures keep day/time within 7 days and drop after the match, phrase before time in Arabic order, refresh every 10 minutes while watching, rebuild on content change.",
+  "feedRevision": 200
 }
