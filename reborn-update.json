@@ -1,10 +1,10 @@
 {
-  "versionCode": 242,
-  "versionName": "1.0.242",
+  "versionCode": 243,
+  "versionName": "1.0.243",
   "packageName": "dev.albzoor.tv.reborn",
-  "sha256": "9c3ec2435628d99c7717d3d64590fc4e3ddb07062255403ab3d2777759c7fd44",
+  "sha256": "54a4624f99393a5b21130c18c4337463cf24b67b3aa6a4157194da3a89d2161e",
   "size": 30119108,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.242/ALBZOOR-242.apk",
-  "notes": "Deep storage slimming: 90MB disposable cap, only active account keeps full catalog, Xtream urls derived not stored, short scope keys, EPG window. Accounts/favourites/settings preserved; migration in background.",
-  "feedRevision": 197
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.243/ALBZOOR-243.apk",
+  "notes": "Text translation completed: translation button defaults to Arabic text (Gemini Live), dubbing stays as a choice, no-key/errors shown in Arabic with key screen, dead on-device option hidden, live-translate setup simplified. Accounts/favourites/settings preserved.",
+  "feedRevision": 198
 }
