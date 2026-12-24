@@ -1,10 +1,10 @@
 {
- "versionCode": 248,
- "versionName": "1.0.248",
+ "versionCode": 249,
+ "versionName": "1.0.249",
  "packageName": "dev.albzoor.tv.reborn",
- "sha256": "afbb63b653d7808a523d68b76302cd83fe2b06860808c3a80fc791a421599162",
+ "sha256": "3e6dd6a68c247ccb404898678218178963d5303783a1cb3a1f37d710e2a26b45",
  "size": 30127300,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.248/ALBZOOR-248.apk",
- "notes": "إصلاح مصادقة ترجمة Gemini Live وإظهار سبب رفض الخدمة",
- "feedRevision": 205
+ "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.249/ALBZOOR-249.apk",
+ "notes": "إصلاح انهيار المشغّل عند الخروج وثقل التنقّل",
+ "feedRevision": 206
 }
