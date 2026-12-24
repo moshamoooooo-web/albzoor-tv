@@ -1,10 +1,10 @@
 {
-  "versionCode": 249,
-  "versionName": "1.0.249",
+  "versionCode": 250,
+  "versionName": "1.0.250",
   "packageName": "dev.albzoor.tv.reborn5k",
-  "sha256": "5f96545a443de959d486762332a3172a856893de8421d634258b944c10087921",
-  "size": 26035664,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn5k-v1.0.249/ALBZOOR-5K-249.apk",
-  "notes": "ALBZOOR 1.0.249",
-  "feedRevision": 1
+  "sha256": "8b856978141990341a5b5e66c0189d43d2a73ba36d86c7a2c20711920b5f887d",
+  "size": 25789638,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn5k-v1.0.250/ALBZOOR-5K-250.apk",
+  "notes": "ALBZOOR 1.0.250",
+  "feedRevision": 2
 }
