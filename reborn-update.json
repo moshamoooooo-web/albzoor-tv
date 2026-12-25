@@ -1,10 +1,1 @@
-{
- "versionCode": 251,
- "versionName": "1.0.251",
- "packageName": "dev.albzoor.tv.reborn",
- "sha256": "25ddcb9c70fd5a0e88b7f4bf1d34bedaf148adf161bde5f7e96a670c47fbb6c8",
- "size": 30127300,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.251/ALBZOOR-251.apk",
- "notes": "رجوع لكود 1.0.247 كما هو برقم أحدث",
- "feedRevision": 208
-}
+{"feedRevision":209,"notes":"إصلاح شامل: حلقة شاشة الانهيار، تنقل ومعاينة أسرع، استعادة الموضع، بحث عربي/إنجليزي، تحميل حسابات M3U مع نسبة تقدم واستكمال","packageName":"dev.albzoor.tv.reborn","sha256":"af49242bc57baf28eb84180650fb4b91a1d7a9ad0ee734a8b907a7efb5132059","size":30131396,"url":"https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.257/ALBZOOR-257.apk","versionCode":257,"versionName":"1.0.257"}
