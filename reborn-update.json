@@ -1,10 +1,10 @@
 {
- "versionCode": 249,
- "versionName": "1.0.249",
- "packageName": "dev.albzoor.tv.reborn",
- "sha256": "3e6dd6a68c247ccb404898678218178963d5303783a1cb3a1f37d710e2a26b45",
- "size": 30127300,
- "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.249/ALBZOOR-249.apk",
- "notes": "إصلاح انهيار المشغّل عند الخروج وثقل التنقّل",
- "feedRevision": 206
+  "versionCode": 250,
+  "versionName": "1.0.250",
+  "packageName": "dev.albzoor.tv.reborn",
+  "sha256": "2076cb7ff338643d439b021ea3f177679b39cd7847d4307048a3fb26379f94f4",
+  "size": 30127300,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.250/ALBZOOR-250.apk",
+  "notes": "إصلاح ثقل التنقل: إيقاف إعادة تشغيل المزامنة، تأجيل التنظيف التلقائي، إزالة كتابات القرص من مسار الضغطة",
+  "feedRevision": 207
 }
