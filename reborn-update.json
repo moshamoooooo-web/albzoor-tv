@@ -1,10 +1,10 @@
 {
-  "feedRevision": 213,
-  "versionCode": 261,
-  "versionName": "1.0.261",
+  "feedRevision": 214,
+  "versionCode": 262,
+  "versionName": "1.0.262",
   "packageName": "dev.albzoor.tv.reborn",
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.261/ALBZOOR-261.apk",
-  "sha256": "33cfa80fc44e8a9cc4353fbd55303f93ae06f6bae793fe1b523eef0d8775cf5d",
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.262/ALBZOOR-262.apk",
+  "sha256": "aded5276e9f44603c8c4d399881e9d8d1016b5323f85062c6e2682aa11f65f51",
   "size": 30135492,
-  "notes": "1.0.261: اللوحة على اليسار، ومحاولة إصلاح الانهيار"
+  "notes": "1.0.262: إصلاح دورة حياة مشغّل VLC والسطح"
 }
