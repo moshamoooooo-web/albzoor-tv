@@ -1,1 +1,10 @@
-{"feedRevision":210,"notes":"تخفيف ذاكرة جذري: فهرس أخف، بلا نسخ مكررة، كاشات أصغر، وصفحة انهيار لا تحجب الرئيسية","packageName":"dev.albzoor.tv.reborn","sha256":"8956bb357a9b7802a3351bf7b89f701fff2d129ccce1ac9e31f4e184f7df7b62","size":30135492,"url":"https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.258/ALBZOOR-258.apk","versionCode":258,"versionName":"1.0.258"}
+{
+  "feedRevision": 211,
+  "versionCode": 259,
+  "versionName": "1.0.259",
+  "packageName": "dev.albzoor.tv.reborn",
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.259/ALBZOOR-259.apk",
+  "sha256": "b5f4fd17d62c06b13182298a9a68db2c0d0d56273318ac5ccf6842ce5d35e9a7",
+  "size": 30135492,
+  "notes": "إصلاح شامل 1.0.259: حماية ملفات M3U، إيقاف VLC عند التبديل، الاحتفاظ بفهارس الحسابات، حجب الأسرار من السجلات"
+}
