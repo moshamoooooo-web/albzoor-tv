@@ -1,10 +1,10 @@
 {
-  "feedRevision": 214,
-  "versionCode": 262,
-  "versionName": "1.0.262",
+  "feedRevision": 215,
+  "versionCode": 263,
+  "versionName": "1.0.263",
   "packageName": "dev.albzoor.tv.reborn",
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.262/ALBZOOR-262.apk",
-  "sha256": "aded5276e9f44603c8c4d399881e9d8d1016b5323f85062c6e2682aa11f65f51",
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.263/ALBZOOR-263.apk",
+  "sha256": "cfc904b8e19dc9d070702ffc8645e6fc9db36a742331666ea11cb797b52a1166",
   "size": 30135492,
-  "notes": "1.0.262: إصلاح دورة حياة مشغّل VLC والسطح"
+  "notes": "1.0.263: فصل سطح VLC قبل حذفه وإزالة تحميل المكتبة على مسار الأفلام"
 }
