@@ -1,10 +1,10 @@
 {
-  "feedRevision": 212,
-  "versionCode": 260,
-  "versionName": "1.0.260",
+  "feedRevision": 213,
+  "versionCode": 261,
+  "versionName": "1.0.261",
   "packageName": "dev.albzoor.tv.reborn",
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.260/ALBZOOR-260.apk",
-  "sha256": "7942ba1b385fc3e88f13019aea5e8aa444394b1d0bd28776f423c3676fdc5aa0",
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.261/ALBZOOR-261.apk",
+  "sha256": "33cfa80fc44e8a9cc4353fbd55303f93ae06f6bae793fe1b523eef0d8775cf5d",
   "size": 30135492,
-  "notes": "1.0.260: إصلاح انهيار VLC بعد المشاهدة الطويلة، لوغو ومعيار جودة ملء الشاشة، لوغو عمود القنوات"
+  "notes": "1.0.261: اللوحة على اليسار، ومحاولة إصلاح الانهيار"
 }
