@@ -1,10 +1,10 @@
 {
-  "feedRevision": 217,
-  "versionCode": 273,
-  "versionName": "1.0.273",
+  "feedRevision": 218,
+  "versionCode": 264,
+  "versionName": "1.0.264",
   "packageName": "dev.albzoor.tv.reborn",
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.273/ALBZOOR-273.apk",
-  "sha256": "5372755c245096112884c22ae5f9289665ff750cf8475ed9103ec0ab82855bac",
-  "size": 32783342,
-  "notes": "1.0.273: مطابقة كاملة بطريقة الذاكرة وإصلاحات نهائية"
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/reborn-v1.0.264/ALBZOOR-264.apk",
+  "sha256": "fec15a92c8b9ef7ea31026a1898da83ec34cf9fe51c8a41ccc84e919ac353e02",
+  "size": 30135492,
+  "notes": "1.0.264: إصلاح التمركز والرجوع لنفس الباقة والقناة"
 }
