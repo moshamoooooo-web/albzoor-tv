@@ -1,1 +1,10 @@
-{"feedRevision":1,"notes":"ALBZOOR الجديد 1.0.1: إصلاح إضافة القوائم والاستيراد النصي وأعمدة التصفح وخيارات ملء الشاشة","packageName":"dev.albzoor.tv.player","sha256":"98616a0957e027b6063217971a8a2f6b9cd45f41cdf2dfc7da13e025eea247f5","size":74911709,"url":"https://github.com/moshamoooooo-web/albzoor-tv/releases/download/player-v1.0.1/ALBZOOR-PHOTO-1.0.1.apk","versionCode":1,"versionName":"1.0.1"}
+{
+  "feedRevision": 2,
+  "notes": "ALBZOOR الجديد 1.0.2: إصلاح الاستيراد النصي والكيبورد المقصوص وأعمدة 264 والخروج والثقل",
+  "packageName": "dev.albzoor.tv.player",
+  "sha256": "fdc6d9131bcf58372d0e1805f8c0778014bd9d2b23fb3f5048b6ab7cc53a0bbf",
+  "size": 74948666,
+  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/player-v1.0.2/ALBZOOR-PHOTO-1.0.2.apk",
+  "versionCode": 2,
+  "versionName": "1.0.2"
+}
