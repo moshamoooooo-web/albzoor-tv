@@ -1,10 +1,1 @@
-{
-  "feedRevision": 2,
-  "notes": "ALBZOOR الجديد 1.0.2: إصلاح الاستيراد النصي والكيبورد المقصوص وأعمدة 264 والخروج والثقل",
-  "packageName": "dev.albzoor.tv.player",
-  "sha256": "fdc6d9131bcf58372d0e1805f8c0778014bd9d2b23fb3f5048b6ab7cc53a0bbf",
-  "size": 74948666,
-  "url": "https://github.com/moshamoooooo-web/albzoor-tv/releases/download/player-v1.0.2/ALBZOOR-PHOTO-1.0.2.apk",
-  "versionCode": 2,
-  "versionName": "1.0.2"
-}
+{"feedRevision":3,"notes":"ALBZOOR الجديد 1.0.3: إصلاح الأعمدة وكل أخطاء التدقيق وقارئ الحسابات بكل الصيغ","packageName":"dev.albzoor.tv.player","sha256":"02ece169d65380eef2e76283d3d8d7d15645df93a9b3aba9189aaadb2053d090","size":74975818,"url":"https://github.com/moshamoooooo-web/albzoor-tv/releases/download/player-v1.0.3/ALBZOOR-PHOTO-1.0.3.apk","versionCode":3,"versionName":"1.0.3"}
